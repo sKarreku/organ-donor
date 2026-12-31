@@ -1,0 +1,331 @@
+#   engine|model|part=numbers (the most visible one first)|...|low=parts its low version (_s) doesn't have|twins=number of ours:the number it stands for
+#   own|model|the car's bones our model takes the place of|1: the stock intake is in it (not with another one fitted)
+engine|airtug|valve=153|block=22|exhaust=13,16|pulleys=161,11,18|belts=147|alternator=14|wires=21,31|small=23,7,12|twins=12:11,14:22
+engine|akane|cover=168|trim=31,10|block=22|pulleys=161,18,11|belts=147|alternator=13|hoses=9|badge=120|small=12,21,28,155|twins=13:22
+engine|aleutian|cover=168|valve=19|block=22|pipes=153|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|hoses=154|badge=120|twins=13:22,154:153
+engine|allander|valve=19|block=22|exhaust=16,15|pulleys=161,11,150|belts=147|alternator=18,13,23|small=152,8|twins=8:18,13:22,150:18,152:23
+engine|ambulance|valve=18|block=22|intake=10,168,31|exhaust=15|pulleys=161,11|belts=147|alternator=7,13,20|small=23|twins=13:22,20:10,168:7
+engine|ambulance2|valve=19|block=22|pipes=157|exhaust=16,15|pulleys=161,8,11|belts=147|alternator=13|fan=144,18|badge=117|small=152,7,31|twins=8:18,13:22
+engine|animus|cover=168|trim=10,7,24|valve=19|block=22|pipes=153|exhaust=16|pulleys=161,11|belts=147|alternator=13|badge=120|twins=13:22
+engine|arcturus|cover=168|trim=152|valve=19|block=22|pipes=153|exhaust=16|pulleys=18,11|belts=30|alternator=13|badge=121,120|small=155|twins=13:22
+engine|asterope2|valve=19|block=22|intake=153,9|exhaust=16|pulleys=161,11|belts=147|alternator=13,18|small=8,150|twins=8:9,13:22,150:18
+engine|astron|cover=168|trim=9,166|valve=19|block=22|pipes=156|exhaust=16|pulleys=161,11|belts=147|alternator=13|badge=120|twins=13:22
+engine|baller2|cover=7|trim=168,9|valve=19|block=22|pipes=156|exhaust=16|pulleys=161,11,18|belts=147|alternator=13,10|badge=121|twins=13:22
+engine|baller8|cover=168|trim=9|valve=19|block=22|intake=153|pipes=15|exhaust=16|pulleys=161,11|belts=147|alternator=13|twins=13:22
+engine|banshee|valve=19|block=22|intake=23|exhaust=16|pulleys=161,12,18|belts=147|alternator=13|wires=21,31|badge=121,120|small=11,155|twins=12:11,13:22
+engine|bfinjection4|cover=11|trim=152,31,9,10,30|valve=17|block=22|intake=23|filter=160|element=148|exhaust=12|pulleys=161,15,18|belts=147|alternator=149|wires=20,21,29|small=16|twins=12:11,15:11,16:11,17:11,29:31,149:11,152:23,160:11
+engine|bison|cover=168|trim=10,7|valve=19|block=22|intake=153|exhaust=16,15|pulleys=161,11,8|belts=147|alternator=13|fan=144,9|hoses=18|badge=120|twins=8:18,9:7,13:22
+engine|bison1800|cover=168|valve=19|block=22|exhaust=16,15|pulleys=161,18,11|belts=30|alternator=13|twins=13:22
+engine|bison3800|cover=168|valve=19|block=22|intake=153,152|exhaust=15|pulleys=161,11,18|belts=147|alternator=13|fan=144,8|hoses=156|wires=21|small=25,26|twins=8:18,13:22
+engine|bison4|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16|pulleys=18,11|belts=30|alternator=13|wires=21,31|twins=13:22
+engine|bison900|valve=19|block=22|filter=149|element=148|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|wires=21,31|small=7|twins=13:22
+engine|blista2|valve=19|block=22|intake=152,10|pipes=156|filter=149,14|exhaust=16|pulleys=161,150,11|belts=147|alternator=7,13,9,20|hoses=30,29|wires=21,31,28|small=163,168,8,146,18,27|low=pipes|twins=8:9,13:22,14:31,20:10,27:10,28:30,29:31,150:18,168:7
+engine|bobcatxl|valve=19|block=22|intake=153|filter=149|exhaust=16,15|pulleys=161,11,18|belts=147|alternator=13|wires=21,30|small=163,155|twins=13:22
+engine|bogan|valve=19|block=22|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|hoses=31|small=23,7,9,8|twins=8:18,13:22
+engine|boxville|valve=19|block=22|intake=153,152|pulleys=161,8|belts=147|alternator=13|fan=144,18|wires=31,21|small=10|twins=8:18,13:22
+engine|brigade|valve=18|block=22|intake=10|pipes=14|exhaust=15,16|pulleys=161,11|belts=147|alternator=7,13,167|fan=144,164|hoses=8,20,31|small=24,9,150,27,21|low=intake,pipes|twins=8:18,13:22,16:14,20:9,27:10,150:18,164:18,167:9
+engine|buccaneer|valve=19|block=22|intake=153|filter=149|exhaust=16|pulleys=161,11|belts=147|alternator=7,13,10|fan=144,150|hoses=9,18|wires=21,30|small=163,168,8,155,164|twins=8:9,13:22,150:18,164:18,168:7
+engine|buffalo|cover=168|trim=9,10|valve=19|block=22|intake=20|exhaust=16|pulleys=161,162,11|belts=147|alternator=13|badge=120|twins=13:22,20:19
+engine|buffalo6|cover=168|trim=10,9|valve=19|block=22|pipes=31|exhaust=16,13,15|pulleys=18,11|belts=30|alternator=14|twins=14:22
+engine|burrito|valve=18|block=22|intake=10,31,7|exhaust=16,13|pulleys=161,11|belts=147|alternator=14|fan=144|small=23|twins=14:22
+engine|caracara4x4|cover=168|trim=9|valve=18|block=22|exhaust=16|pulleys=161,11|belts=147,30|alternator=13|badge=121|twins=13:22
+engine|carbonizzare|valve=19|block=22|pipes=29|exhaust=16,15|pulleys=161,12|belts=147|alternator=13|hoses=8|wires=31,30|badge=120|small=11,9,155,28|twins=8:9,12:11,13:22
+engine|cavalcade3|cover=7|trim=168,9|valve=19|block=22|pipes=156|exhaust=16,15|pulleys=161,11,8|belts=147|alternator=13|hoses=18|wires=21|small=150|twins=8:18,13:22,150:18
+engine|chavosxs|cover=9|trim=168,10|valve=19|block=22|pipes=156|exhaust=16|pulleys=161,11|belts=147|alternator=13|small=7|twins=13:22
+engine|cheetah2|cover=168|valve=19|block=22|intake=153,9|exhaust=16|hoses=18,157|wires=31,21|badge=121,120|small=8,11|twins=8:18
+engine|chino|valve=19|block=22|intake=153|pipes=31|filter=149,18,15|exhaust=16|pulleys=161,11|belts=147|alternator=13|fan=144,8|hoses=29|wires=21,30,14|small=25,163,23,155,150,26|twins=8:18,13:22,14:31,15:31,29:31,150:18
+engine|comet7|block=22|exhaust=15,13|pulleys=8,11|belts=30|alternator=18,16|twins=8:18,16:22
+engine|cometretro|block=22|intake=153,10,9|exhaust=16|pulleys=161,11|belts=147,29|alternator=13,23,163,20|fan=164,144,31,18,162,14,17|wires=21,30,15|small=8,155,12|twins=8:18,12:11,13:22,14:22,15:31,17:11,20:10,29:31,162:161
+engine|contender|cover=168|trim=10|valve=19|block=22|intake=153|exhaust=16,15|pulleys=161,11,18|belts=147|alternator=13|wires=21|small=8|twins=8:18,13:22
+engine|coquette|cover=168|trim=9|valve=19|block=22|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|twins=13:22
+engine|coquette2|valve=19|block=22|intake=153|filter=149|exhaust=16|pulleys=161,11|belts=147|alternator=13|fan=144,18|wires=21,30|badge=120|small=163,12,155|twins=12:11,13:22
+engine|coquette4|cover=168|valve=19|block=22|intake=153,167|exhaust=16,13|wires=21|small=165|twins=165:167
+engine|crawler|valve=19|block=22|intake=152|exhaust=16|pulleys=161,11,18|belts=147|alternator=13,8|hoses=31,157|wires=30,29|small=9|twins=8:9,13:22,29:31
+engine|cypher|cover=168|trim=10,12,9|valve=19|block=22|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|badge=120|small=7|twins=9:7,12:11,13:22
+engine|declasse500|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16|pulleys=161,11,18|belts=147|alternator=13,10|hoses=30|wires=21,27|small=163,146,155,12|twins=12:11,13:22,27:30
+engine|devanity|valve=19|block=22|intake=153|filter=149|exhaust=16|pulleys=161,11|belts=147|alternator=13,10|fan=144,18|wires=21,30,31|small=0,4,5|twins=13:22
+engine|deviant|cover=168|valve=19|block=22|intake=153|filter=154,9,18,27,162,12|exhaust=16|pulleys=161,11|belts=147|alternator=13|wires=21,30|small=8|twins=8:9,12:11,13:22,27:147,162:161
+engine|dominator|valve=19|block=22|intake=9,153,154,152,148,166,10,31,137|exhaust=16|pulleys=161,11|belts=147|alternator=13,168|hoses=7|small=155|twins=13:22,168:7
+engine|dominator7|valve=19|block=22|intake=154|filter=153,156,21,7,152,12,30,31,8,9|exhaust=16,15|pulleys=161,11,18|belts=147|alternator=13|twins=8:18,12:11,13:22,154:153
+engine|dominator9|valve=8|block=22|intake=18,153,168,149,28,10|pipes=15|filter=156,27,9,166,23,152|element=148|exhaust=16|pulleys=164|belts=30|alternator=150,13|hoses=7|wires=21|small=31,155,160|low=filter,element|twins=8:18,13:22,27:30,28:30,150:18,160:149,164:18,168:7
+engine|dominatorclassic|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16,15|pulleys=161,8,11|belts=147|alternator=13|fan=144,18|wires=21,30|small=163,7,155|twins=8:18,13:22
+engine|dorado|cover=168|valve=19|block=22|intake=153,9,152,7|exhaust=16|pulleys=161,11,150|belts=147|alternator=13|fan=144,18|hoses=30|wires=31|small=23,8,10|twins=8:9,10:7,13:22,150:18
+engine|drafter|cover=7|trim=168|valve=19|block=22|pipes=146|exhaust=16|pulleys=161,11,8|belts=147|alternator=13,10|hoses=30|badge=120|small=9,18|twins=8:18,13:22
+engine|dubsta|cover=168|trim=9,10,152|valve=19|block=22|intake=20,7|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|hoses=27|badge=120|twins=13:22,20:19,27:7
+engine|emerus|cover=168|trim=31|block=22|intake=153|small=11|twins=11:31
+engine|emperor|valve=19|block=22|intake=153|filter=149,20,156,9|exhaust=18|pulleys=161,11,8|belts=147|alternator=13,10|wires=21,30|small=12|twins=8:18,12:11,13:22,20:10
+engine|feroci|cover=168|trim=7|valve=19|block=22|pipes=153|exhaust=16,15|pulleys=161,11|alternator=13|fan=144,18|wires=21|badge=121|twins=13:22
+engine|firetruk2|valve=153|block=22|pipes=156|pulleys=162,161,11,18|belts=147|alternator=13|fan=7|hoses=157|twins=13:22,157:156
+engine|fr36|cover=7|trim=168,9|valve=19|block=22|intake=27,153|pipes=156|exhaust=16|pulleys=161,11|belts=147|alternator=13,18|hoses=10,30|wires=21|small=8|twins=8:7,10:7,13:22,27:7
+engine|furia|cover=168|trim=8|valve=19|block=22|intake=153,152|hoses=18,157,156|small=172,57,155|twins=8:18
+engine|futo|cover=8|valve=19,18|block=22|intake=9|exhaust=16,15|pulleys=161,12,150|belts=147|alternator=13|fan=7|hoses=31|wires=21,30|small=24,23,168,11|twins=8:9,12:11,13:22,150:18,168:7
+engine|ganado|valve=19|block=22|intake=153|filter=149|exhaust=16,15|pulleys=161,11|belts=147|alternator=13|fan=144,18|wires=21,30|small=163,155|twins=13:22
+engine|gauntlet4|valve=18|block=22|intake=153,157,149,30|exhaust=16,15|pulleys=161,11,8|belts=147|alternator=13|small=160|twins=8:18,13:22,160:149
+engine|gauntlet5|valve=19|block=22|intake=153|filter=78,18,149,30,7|exhaust=16,15|pulleys=161,11|belts=147|alternator=13|fan=144,8|wires=21,27|small=163,155|twins=8:18,13:22,27:30
+engine|granger|cover=168|trim=18|valve=19|block=22|intake=153,156,7|exhaust=16|pulleys=161,11,8|belts=147|alternator=13|wires=21|small=163,10,23|twins=8:18,10:7,13:22
+engine|granger3600lx|cover=168|trim=10,9|valve=19|block=22|intake=153|exhaust=16|pulleys=18,11|belts=30|alternator=13|fan=144|hoses=157|small=146,27,8,23|twins=8:9,13:22,27:30
+engine|gresleyxt|cover=168|valve=19|block=22|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|small=7|twins=13:22
+engine|greta|cover=168|trim=10,12,7,152|valve=19|block=22|pipes=157|pulleys=161,11|belts=147|alternator=13|small=24,6,15|twins=12:11,13:22
+engine|grouse|valve=19|block=22|intake=153|exhaust=16|pulleys=161,11,8|belts=147|alternator=13,168|hoses=7,9|wires=21|small=18,10|twins=8:18,10:7,13:22,168:7
+engine|growler|block=22|twins=
+engine|guardiantx2|valve=19|block=22|intake=167,153|exhaust=16|pulleys=161,11|belts=147|alternator=13|fan=144,18,168|hoses=30|wires=21|small=7,165|twins=13:22,165:167,168:7
+engine|hellion|cover=168,27|valve=19|block=22|intake=153,7|pipes=156|filter=149,9|exhaust=13|pulleys=161,11|belts=147|alternator=16,10|fan=144,18|wires=21|small=23,8|twins=8:7,9:7,10:7,16:22,27:7
+engine|hermes|valve=19|block=22|intake=153|filter=149|exhaust=16|pulleys=161,8,11|belts=147|alternator=13|fan=144,18|wires=21,30|small=163,155|twins=8:18,13:22
+engine|hustler|valve=19|block=22|intake=153,149,152,10,150,146,145|exhaust=16,13|pulleys=161,11,18|belts=147|alternator=14|wires=30,21,29|badge=117|small=31,155,12|twins=12:11,13:22,14:22,29:31
+engine|impaler5|cover=168|valve=19|block=22|intake=153,156|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|wires=21,30|small=163,155|twins=13:22
+engine|impaler6|valve=19|block=22|intake=153|filter=149|exhaust=16|pulleys=161,18,11|belts=147|alternator=13|fan=144,8|wires=21,30|small=163,155|twins=8:18,13:22
+engine|infernus2|cover=168|valve=19|block=22|intake=153,7|pipes=15,157|exhaust=16|pulleys=18,11|belts=147|alternator=10,13|badge=121|small=29,167,25,166,20,8,9,21,156|twins=9:7,10:7,13:22
+engine|intruder|cover=7|trim=168,9,12|valve=19|block=22|intake=157,10|pipes=156|exhaust=16|pulleys=161,11|belts=147|alternator=13,27|fan=144,18|wires=21,151|small=8|twins=8:7,10:7,12:11,13:22,27:7,151:156
+engine|iota|valve=19|block=22|intake=153|exhaust=16|pulleys=161,11,8|belts=147|alternator=13|fan=144,18|wires=21,30|small=163,155|twins=8:18,13:22
+engine|italirsx|cover=168|trim=165,8,152|valve=19|block=22|intake=153,167|exhaust=16|hoses=18|wires=21|badge=120|small=166,151,155|twins=8:18,151:165
+engine|jubilee|cover=168|trim=10,7,152|valve=19|block=22|exhaust=16|pulleys=161,162,11,18|belts=147|alternator=13|badge=120|twins=13:22
+engine|jugular|cover=168,152,27|valve=19|block=22|pipes=156|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|hoses=31|badge=121|small=30,29|twins=13:22,27:30,29:31
+engine|kamacho|cover=168|trim=10,9|valve=19|block=22|intake=153|exhaust=16,15|pulleys=161,18,11|belts=147|alternator=7,13|hoses=30,156|badge=120|small=31|twins=13:22
+engine|landstalker2|cover=168,7|valve=19|block=22|intake=153|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|twins=13:22
+engine|lasso|valve=19|block=22|intake=154,153,27|exhaust=15,16,13|pulleys=161,11,150|belts=147|alternator=14,18,7|hoses=31,8,30|wires=21,29|small=168,9,10,155|twins=8:18,14:22,27:7,29:31,150:18,168:7
+engine|lowline|cover=168|block=22|intake=153|exhaust=16|pulleys=161,8,11|belts=147|alternator=13|hoses=18,31|badge=120|small=150|twins=8:18,13:22,150:18
+engine|mambagt|valve=19|block=22|intake=152,153,11,150|exhaust=16|pulleys=18,161,31|belts=147|alternator=13|wires=21,30|badge=117|small=12,146,155,9,163,145|twins=12:11,13:22,31:11
+engine|manana|valve=19|block=22|intake=18,157,14,27,21,163,162|filter=149,156,7,9,29|exhaust=16|pulleys=161,11,150|belts=147,30|alternator=13|fan=144,8|small=12,31|twins=8:18,12:11,13:22,14:22,27:147,29:31,150:18,162:161
+engine|marshall|cover=168|trim=10,9,8|valve=19|block=22|exhaust=16|pulleys=161,12,18|belts=147|alternator=7,13,167|wires=21|badge=120|small=27,20,11,26|twins=8:7,12:11,13:22,20:9,27:7,167:9
+engine|meritlx|cover=7|trim=168,10,9|valve=19|block=22|pipes=156|exhaust=15,13|pulleys=161,11|belts=147|alternator=16|badge=120|small=20,28|twins=16:22,20:10
+engine|mesa|valve=19|block=22|intake=153,156,8|pipes=157|exhaust=16|pulleys=161,11,150|belts=147|alternator=13|hoses=31,9,18|wires=29|small=7,164|twins=7:9,8:9,13:22,29:31,150:18,164:18
+engine|minivan|cover=168|trim=9|valve=19|block=22|pulleys=161,11|belts=147|alternator=18,13|fan=144,149|hoses=8|small=7,31|twins=7:9,8:18,13:22
+engine|montagne|cover=7|trim=168,9,10,12|block=22|exhaust=16|pulleys=161,11|belts=147|alternator=23,13|twins=12:11,13:22
+engine|montagnepu|cover=7|trim=168|valve=19|block=22|intake=153|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|fan=144,8|hoses=31|wires=21,30|badge=120|small=9|twins=8:18,13:22
+engine|montagnexl|cover=168,10|valve=19|block=22|intake=153|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|fan=144,8|wires=21|badge=120|small=146|twins=8:18,13:22
+engine|moocher|valve=19|block=22|intake=152|filter=149|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|fan=144,31|wires=21,30|small=163,155|twins=13:22
+engine|mule|valve=153,167|block=22|intake=154|pipes=146|exhaust=16,15|pulleys=161,11,150|belts=147|alternator=13|fan=144,8|hoses=18|twins=8:18,13:22,150:18,154:153
+engine|neon|cover=49|small=10|motor=50|twins=
+engine|packer|valve=19|block=22|intake=153,152|exhaust=16,15|pulleys=161|belts=147|alternator=13|fan=144,18,7|hoses=157|wires=31,30|small=8|twins=8:18,13:22
+engine|paragon|cover=168,11|valve=19|block=22|intake=154|exhaust=16,15|pulleys=161,12,18|belts=147|alternator=13|small=85|twins=12:11,13:22
+engine|parkland|valve=19|block=22|intake=153|filter=149,8|element=148|exhaust=16|pulleys=161,11,150|belts=147|alternator=13|fan=144,18|wires=21,30|small=163,155|twins=8:18,13:22,150:18
+engine|patriot3|valve=19|block=22|intake=153|filter=149,11|exhaust=16,15|pulleys=161,12,18|belts=147|alternator=13|wires=21|small=163,155|twins=12:11,13:22
+engine|penumbra|cover=168|trim=150,9,16|valve=19|block=22|exhaust=15|pulleys=161,18,11|belts=147|alternator=7,13|wires=21,31|badge=121,120|small=6,8,10,26|twins=8:18,9:7,10:7,13:22,16:31,150:18
+engine|penumbraff|cover=18|trim=144|valve=19|block=22|intake=8,168|pipes=156|filter=11|element=148|exhaust=16,15|pulleys=161,17|belts=147|alternator=9,10,7,13|hoses=31,30,157,150|wires=21,29,26|small=6,12,27,164,23,20,155,28|low=filter,element|twins=8:9,12:11,13:22,17:11,20:9,26:30,27:7,29:31,144:10,150:18,157:156,164:18,168:7
+engine|phoenix|valve=19|block=22|intake=153|filter=149,1,9,27|exhaust=16|pulleys=161,11,150|belts=147|alternator=13,8|fan=144,18|wires=21,30,31|small=155,7|twins=7:9,8:9,13:22,27:30,150:18
+engine|picador|valve=19|block=22|intake=153|filter=149|element=148|exhaust=15,16|pulleys=161,12|belts=147|alternator=13,10|fan=144,18|wires=21,30|small=163,23,11,20,7,9|twins=12:11,13:22,20:10
+engine|pmp700|cover=168,9|valve=19|block=22|intake=153,7|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|hoses=146|wires=21|small=10|low=hoses|twins=10:7,13:22
+engine|primo|cover=168,18,12|valve=19|block=22|pulleys=161,11|belts=147|alternator=13|small=30|twins=12:11,13:22
+engine|raiden|motor=50|twins=
+engine|rancher|valve=19|block=22|intake=153|filter=149|exhaust=16,13|pulleys=8,11|belts=30|alternator=14|hoses=18|small=7|twins=8:18,14:22
+engine|rebel|valve=19|block=22|filter=149|element=148|exhaust=16|pulleys=161,12,150|belts=147|alternator=7,13|fan=144,8|hoses=156,18|wires=21|small=23,163,11,10,9,168|twins=8:18,12:11,13:22,150:18,168:7
+engine|reblagts|cover=168|trim=10,11,7|valve=19|block=22|exhaust=16|pulleys=161,12|belts=147|alternator=13|badge=120,121|small=85|twins=12:11,13:22
+engine|reclaimer|cover=10|trim=168,8,20|valve=19|block=22|exhaust=16|pulleys=161,11,18|belts=147|alternator=7,13|wires=31,21|badge=120|small=9,6,27,23,26,12|twins=8:7,13:22,20:9,27:7
+engine|reclaimerclassic|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16,15|pulleys=161,11,8|belts=147|alternator=13|fan=144,18|wires=21,30|small=163,155,150|twins=8:18,13:22,150:18
+engine|rentalbus|valve=18|block=22|intake=167,10,31,156|exhaust=16|pulleys=161,11|belts=147|alternator=13|fan=144|small=23|twins=13:22
+engine|riata|valve=19|block=22|exhaust=16|pulleys=161,11,8|belts=147|alternator=23,13,7|hoses=18|twins=8:18,13:22
+engine|riataclassic|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16,15|pulleys=161,11,18|belts=147|alternator=13|wires=21,30|small=163,155|twins=13:22
+engine|riot|valve=19|block=22|intake=153|exhaust=16|pulleys=161,11,8|belts=147|alternator=13|fan=144,18|twins=8:18,13:22
+engine|ripley|valve=19|block=22|twins=
+engine|ruiner|valve=19|block=22|intake=153,157,12,152|filter=149|element=148|exhaust=16|pulleys=161,11,18|belts=147|alternator=23,13,7|wires=21,29|small=163,155,17,31|twins=12:11,13:22,17:11,29:31,152:23
+engine|rumpo|valve=18|block=22|intake=153|exhaust=16,13|pulleys=161,11,150|belts=147|alternator=14|fan=144,8|hoses=31|twins=8:18,14:22,150:18
+engine|sandking_4dr|cover=168|trim=10,27,31|valve=19|block=22|pipes=156|exhaust=16|pulleys=161,12,18|belts=147|alternator=7,13,30|hoses=157,151|wires=21|small=20,9,11,26|twins=9:7,12:11,13:22,20:10,27:7,30:10,31:11,151:156
+engine|sandkingxt|cover=168|trim=10,150,20|valve=19|block=22|intake=9,8|exhaust=16|pulleys=161,12,18|belts=147|alternator=7,13,28|hoses=156|wires=21|badge=120|small=167,11,27,26|twins=8:7,12:11,13:22,20:7,27:7,28:9,150:9,156:7,167:9
+engine|schafter3|cover=168|trim=9|valve=19|block=22|pipes=13|exhaust=16|pulleys=161,11|belts=147|alternator=14|badge=120|twins=13:22,14:22
+engine|schafters|cover=168|trim=9,10,152|valve=19|block=22|intake=153,167,154|exhaust=15|pulleys=161,18,11|belts=147|alternator=23,7|hoses=8,30|badge=120|small=24,145,20,27,12|twins=7:9,8:9,12:11,20:9,27:30,145:23
+engine|schutzen|cover=168|trim=9,10,152|valve=19|block=22|intake=153,167,154|exhaust=15|pulleys=161,18,11|belts=147|alternator=23,7|hoses=8,30|badge=120|small=24,145,20,27,12|twins=7:9,8:9,12:11,20:9,27:30,145:23
+engine|sentinelclassic2|valve=19|block=22|intake=153|exhaust=16,15|pulleys=161,18,11|belts=147|alternator=13|hoses=31|small=8,29,12|twins=8:18,12:11,13:22,29:31
+engine|shifter|valve=19|block=22|intake=20,7|exhaust=16|pulleys=161,11,8|belts=147|alternator=13|fan=144,18|small=150,168,28|twins=8:18,13:22,20:19,150:18,168:7
+engine|shuttle|valve=19|block=22|intake=7|exhaust=16,15|pulleys=161,11,18|belts=147|alternator=13|small=168|twins=13:22,168:7
+engine|slamvan|valve=19|block=22|intake=153|filter=149,9,31|element=148|exhaust=16|pulleys=161,11|belts=147|alternator=13|fan=144,18|hoses=156|wires=21,30|small=163,155,7|twins=13:22
+engine|speedo|valve=18|block=22|intake=10,31,156|exhaust=16|pulleys=161,11|belts=147|alternator=13|fan=144,8|small=23|twins=8:18,13:22
+engine|spritz|cover=10|trim=168,7,167,31|valve=19|block=22|intake=9,27|pipes=156,146|pulleys=161,11,150|belts=147|alternator=13|fan=144,164|hoses=18|small=8,30,21,12,20|low=pipes|twins=8:9,12:11,13:22,27:10,30:10,31:11,150:18,164:18,167:9
+engine|stallion|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16,15|pulleys=161,8,12|belts=147|alternator=13|fan=144,18|wires=21,30|small=163,11,155,10,150,31|twins=8:18,12:11,13:22,150:18
+engine|stanier|cover=168|valve=19|block=22|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|hoses=157|wires=21,31|badge=120|small=163,155|twins=13:22
+engine|stanier55|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16|pulleys=161,11|belts=147|alternator=13|wires=21,30|small=163,155|twins=13:22
+engine|stanierg2|cover=168|valve=19|block=22|intake=153|exhaust=16|pulleys=161,11|belts=147|alternator=13|hoses=30|wires=21,31|badge=120|small=6,18,155|twins=13:22
+engine|sugoi|valve=19|block=22|intake=9,167,7|pulleys=161,11,18|belts=147|alternator=13|hoses=168|small=27|twins=13:22,168:7
+engine|sultan|cover=168|trim=10,20|valve=18|block=22|intake=153|exhaust=16,13,15|pulleys=161,8,11|belts=147|alternator=14|fan=7|small=9,150,28,12|twins=8:18,12:11,14:22,20:9,150:18
+engine|sungrazer|valve=18|block=22|intake=153|filter=149|element=148|exhaust=16|pulleys=161,8,11|belts=147|alternator=13|fan=144,150|wires=21,30|small=163,155|twins=8:18,13:22,150:18
+engine|swamp|valve=19|block=22|intake=153|filter=149|element=148|pulleys=161,18,11|belts=147|alternator=13|wires=21,30|small=163,155|twins=13:22
+engine|taco|valve=19|block=22|intake=153,152|pulleys=161,8|belts=147|alternator=13|fan=144,18,7|wires=31,21|small=10|twins=8:18,13:22
+engine|tailgater2|cover=168|trim=9|valve=19|block=22|intake=167|exhaust=16,15,13|pulleys=18,11|belts=30|alternator=8,14|wires=31|badge=120|small=150|twins=8:9,14:22,150:18
+engine|tempesta|valve=19|block=22|intake=152|exhaust=16,13,15|badge=121|small=18,21|twins=
+engine|thrax|cover=168|valve=19,18|block=22|intake=153,154,157,152|pipes=156|exhaust=16|small=167,165,21|twins=
+engine|tiptruck|valve=19|block=22|intake=167,153|exhaust=16|pulleys=161,11|belts=147|alternator=13|fan=144,18,168|hoses=30|small=165,31,12,7|twins=13:22,31:11,165:167,168:7
+engine|toros|cover=168|trim=10,9|valve=19|block=22|intake=153|exhaust=16|pulleys=161,11|belts=147|alternator=13|badge=120|twins=13:22
+engine|transgressor|valve=19|block=22|intake=153|filter=149,7,18|pulleys=161,8,12|belts=147|alternator=13|wires=21,30|small=163,168,11|twins=8:18,12:11,13:22,168:7
+engine|trotter|valve=19|block=22|exhaust=16|pulleys=18,11|belts=30|alternator=13|fan=7|twins=13:22
+engine|tulip|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16|pulleys=161,8,12|belts=147|alternator=13|fan=144,31|hoses=18|wires=21,30|small=23,11,155,150|twins=8:18,12:11,13:22,150:18
+engine|tulip2|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16|pulleys=161,11,18|belts=147|alternator=13|fan=144|wires=21,30|small=163,155,9|twins=13:22
+engine|vamos|valve=19|block=22|intake=153|filter=149,18|exhaust=16|pulleys=161,11,150|belts=147|alternator=10,13|fan=144,8|wires=21,30|small=163,155|twins=8:18,13:22,150:18
+engine|vectre|cover=7|trim=168,31,10|valve=19|block=22|exhaust=16|pulleys=161,11|belts=147|alternator=23,13|small=21,9|twins=13:22
+engine|verus|cover=74|valve=19|block=22|wires=31|small=24,23,75,11|twins=
+engine|vigero3|cover=9|trim=168|valve=19|block=22|intake=153,149|filter=10,156,30,8,160|exhaust=16,15|pulleys=161,11|belts=147|alternator=13|hoses=7|small=20,155,27|twins=8:9,13:22,20:10,27:7,155:149,160:149
+engine|vitello|valve=19|block=22|intake=9|pipes=14|exhaust=16|hoses=18|small=8,23,11|twins=8:18
+engine|vivanite|cover=168|valve=19|block=22|pulleys=161,11,18|belts=147|alternator=10,13|hoses=156|badge=120|small=31|twins=13:22
+engine|vstr|cover=7|trim=168,18,28|valve=19|block=22|pipes=15|exhaust=16,14|pulleys=161,8,11|belts=147|alternator=13|hoses=30|badge=121|small=9,27,10|twins=8:18,9:7,13:22,14:15,27:30,28:30
+engine|walton|valve=19|block=22|intake=153|filter=149|exhaust=16,15|pulleys=161,11,8|belts=147|alternator=13|fan=144,18|wires=21,30,31|small=163,12,155,7,9|twins=8:18,12:11,13:22
+engine|wastelander|valve=19|block=22|intake=153,152|filter=148|exhaust=16|pulleys=161,11,8|belts=147|alternator=13|wires=21,20|small=18,149,167,155|twins=8:18,13:22
+engine|willard|cover=168,8,23|block=22|intake=9|pipes=16|exhaust=15|pulleys=161,12|belts=147|alternator=13|hoses=31,18|small=11,28|twins=8:9,12:11,13:22,16:15
+engine|windsor2|cover=168|trim=10,154|valve=19|block=22|intake=122,85,152|exhaust=16|pulleys=161,18,11|belts=147|wires=21|twins=154:152
+engine|woodland|valve=153,168|block=22|intake=154|exhaust=16|pulleys=161,8,11|belts=147|alternator=152,13|hoses=18|wires=21,31|small=7|twins=8:18,13:22,154:153
+engine|xls|cover=168|trim=10,7|valve=19|block=22|pipes=153,157|exhaust=16|pulleys=161,11|belts=147|alternator=13|twins=13:22
+engine|yosemite|valve=19|block=22|intake=153|filter=149|element=148|exhaust=16|pulleys=161,11,8|belts=147|alternator=13|hoses=18|wires=21,30|small=163,12|twins=8:18,13:22
+engine|yosemite1500|cover=168|valve=19|block=22|exhaust=16|pulleys=161,11|belts=147|alternator=23,13|fan=144,18|wires=21,30|small=152,9,10,155,12|twins=13:22,152:23
+engine|youga2|valve=19|block=22|intake=153|exhaust=16,15|pulleys=161,11|belts=147|alternator=13|wires=21,30|small=163,155|twins=13:22
+engine|yougaxl|valve=19|block=22|exhaust=16|pulleys=161,11,8|belts=147|alternator=13|fan=144,18|twins=8:18,13:22
+engine|zion2|cover=168|trim=9|valve=19|block=22|exhaust=16|pulleys=161,11|belts=147|alternator=13|badge=120|small=155|twins=13:22
+engine|zorrusso|cover=118|valve=18|block=22|intake=153|exhaust=16|hoses=7,31|small=12,9,11,155|twins=
+own|airtug|engine_belt engine_mesh|0
+own|akane|engine_belt engine_mesh|0
+own|aleutian|engine_belt engine_mesh|0
+own|allander|engine_belt engine_mesh|0
+own|ambulance|engine_belt engine_mesh|0
+own|ambulance2|deform_skinbone_019 deform_skinbone_020 engine_belt engine_fan_mesh engine_mesh|0
+own|animus|engine_belt engine_mesh|0
+own|arcturus|engine_belt engine_header engine_mesh mod_intake_attach|1
+own|asterope2|engine_belt engine_mesh|0
+own|astron|engine_belt engine_mesh|0
+own|baller2|engine_belt engine_mesh|0
+own|baller8|engine_belt engine_mesh|0
+own|banshee|engine_belt engine_mesh|0
+own|bfinjection4|engine_belt engine_mesh|0
+own|bison|engine_belt engine_fan_mesh engine_mesh|0
+own|bison1800|engine_belt engine_mesh|0
+own|bison3800|deform_skinbone_021 engine_belt engine_fan_mesh engine_mesh|0
+own|bison4|engine_belt engine_mesh|0
+own|bison900|engine_belt engine_mesh|0
+own|blista2|deform_skinbone_011 deform_skinbone_012 deform_skinbone_013 deform_skinbone_014 engine_belt engine_mesh|0
+own|bobcatxl|engine_belt engine_mesh|0
+own|bogan|engine_belt engine_mesh|0
+own|boxville|engine_belt engine_fan_mesh engine_mesh|0
+own|brigade|engine_belt engine_fan_mesh engine_mesh|0
+own|buccaneer|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|buffalo|engine_belt engine_mesh|0
+own|buffalo6|engine_belt engine_mesh|0
+own|burrito|engine_belt engine_fan_mesh engine_mesh|0
+own|caracara4x4|engine_belt engine_mesh|0
+own|carbonizzare|engine_belt engine_mesh|0
+own|cavalcade3|engine_belt engine_mesh|0
+own|chavosxs|engine_belt engine_mesh|0
+own|cheetah2|engine_mesh|0
+own|chino|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|comet7|engine_belt engine_mesh|0
+own|cometretro|engine_belt engine_fan_mesh engine_mesh|0
+own|contender|engine_belt engine_mesh|0
+own|coquette|engine_belt engine_mesh|0
+own|coquette2|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|coquette4|engine_mesh|0
+own|crawler|engine_belt engine_mesh|0
+own|cypher|engine_belt engine_mesh|0
+own|declasse500|engine_belt engine_headers engine_mesh intake_attach|1
+own|deviant|deform_skinbone_027 engine_belt engine_headers engine_mesh intake_attach|1
+own|dominator|engine_belt engine_headers engine_mesh intake_attach|1
+own|dominator7|engine_belt engine_mesh engine_headers intake_attach|1
+own|dominator9|engine_belt engine_mesh intake_attach|1
+own|dominatorclassic|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|dorado|engine_belt engine_fan_mesh engine_mesh|0
+own|drafter|deform_skinbone_010 engine_belt engine_mesh|0
+own|dubsta|engine_belt engine_mesh|0
+own|emerus|engine_mesh|0
+own|emperor|engine_belt engine_header engine_mesh mod_intake_attach|1
+own|feroci|engine_belt engine_fan_mesh engine_mesh|0
+own|firetruk2|engine_belt engine_fan_mesh engine_mesh|0
+own|fr36|engine_belt engine_mesh|0
+own|furia|engine_mesh|0
+own|futo|engine_belt engine_fan_mesh engine_mesh|0
+own|ganado|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|gauntlet4|engine_belt engine_headers engine_mesh mod_intake_attach|1
+own|gauntlet5|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|granger|engine_belt engine_mesh|0
+own|granger3600lx|engine_belt engine_fan_mesh engine_mesh|0
+own|gresleyxt|engine_belt engine_mesh|0
+own|greta|engine_belt engine_mesh|0
+own|grouse|engine_belt engine_mesh|0
+own|growler|engine_mesh|0
+own|guardiantx2|deform_skinbone_015 engine_belt engine_fan_mesh engine_mesh|0
+own|hellion|engine_belt engine_fan_mesh engine_mesh|0
+own|hermes|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|hustler|engine_belt engine_mesh exhaust_manifolds exhaust_manifolds_1 mod_intake_attach|1
+own|impaler5|engine_belt engine_cover engine_headers engine_mesh|1
+own|impaler6|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|infernus2|engine_belt engine_mesh|0
+own|intruder|engine_belt engine_fan_mesh engine_mesh|0
+own|iota|engine_belt engine_fan_mesh engine_mesh|0
+own|italirsx|engine_mesh|0
+own|jubilee|engine_belt engine_mesh|0
+own|jugular|engine_belt engine_mesh engine_badge|0
+own|kamacho|engine_belt engine_mesh|0
+own|landstalker2|engine_belt engine_mesh|0
+own|lasso|deform_skinbone_005 engine_belt engine_mesh|0
+own|lowline|engine_belt engine_mesh|0
+own|mambagt|engine_belt engine_mesh|0
+own|manana|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|meritlx|engine_belt engine_mesh|0
+own|mesa|engine_belt engine_mesh|0
+own|minivan|engine_belt engine_fan_mesh engine_mesh|0
+own|montagne|engine_belt engine_mesh|0
+own|montagnepu|engine_belt engine_fan_mesh engine_mesh|0
+own|montagnexl|engine_belt engine_fan_mesh engine_mesh|0
+own|moocher|engine_belt engine_fan_mesh engine_mesh|0
+own|mule|deform_skinbone_009 deform_skinbone_010 engine_belt engine_fan_mesh engine_mesh|0
+own|packer|deform_skinbone_003 deform_skinbone_004 engine_belt engine_fan_mesh engine_mesh|0
+own|paragon|engine_belt engine_mesh|0
+own|parkland|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|patriot3|engine_belt engine_mesh|0
+own|penumbra|deform_skinbone_001 engine_belt engine_mesh|0
+own|penumbraff|engine_belt engine_mesh|0
+own|phoenix|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|picador|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|pmp700|engine_belt engine_mesh|0
+own|primo|engine_belt engine_mesh|0
+own|rancher|engine_belt engine_mesh|0
+own|rebel|engine_belt engine_fan_mesh engine_mesh|0
+own|reblagts|engine_belt engine_mesh|0
+own|reclaimerclassic|engine_belt engine_fan_mesh engine_mesh|0
+own|rentalbus|engine_belt engine_fan_mesh engine_mesh|0
+own|riata|engine_belt engine_mesh|0
+own|riataclassic|engine_belt engine_mesh|0
+own|riot|engine_belt engine_fan_mesh engine_mesh|0
+own|ripley|engine_mesh|0
+own|ruiner|engine_belt engine_mesh engine_headers mod_intake_attach|1
+own|rumpo|engine_belt engine_fan_mesh engine_mesh|0
+own|sandking_4dr|deform_skinbone_018 engine_belt engine_mesh|0
+own|sandkingxt|engine_belt engine_mesh|0
+own|schafter3|engine_belt engine_mesh|0
+own|schafters|engine_belt engine_mesh|0
+own|schutzen|engine_belt engine_mesh|0
+own|sentinelclassic2|engine_belt engine_mesh|0
+own|shifter|engine_belt engine_fan_mesh engine_mesh|0
+own|shuttle|engine_belt engine_mesh|0
+own|slamvan|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|speedo|engine_belt engine_fan_mesh engine_mesh|0
+own|spritz|engine_belt engine_fan_mesh engine_mesh|0
+own|stallion|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|stanier|engine_belt engine_mesh|0
+own|stanier55|engine_belt engine_headers engine_mesh mod_intake_attach|1
+own|stanierg2|engine_belt engine_cover engine_headers engine_mesh|0
+own|sugoi|engine_belt engine_mesh|0
+own|sultan|engine_belt engine_fan_mesh engine_mesh|0
+own|sungrazer|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|swamp|engine_belt engine_mesh|0
+own|taco|engine_belt engine_fan_mesh engine_mesh|0
+own|tailgater2|engine_belt engine_mesh|0
+own|tempesta|engine_mesh|0
+own|thrax|engine_mesh|0
+own|tiptruck|engine_belt engine_fan_mesh engine_mesh|0
+own|toros|engine_belt engine_mesh|0
+own|transgressor|engine_belt engine_mesh mod_intake_attach|1
+own|trotter|engine_belt engine_fan_mesh engine_mesh|0
+own|tulip|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|tulip2|engine_belt engine_fan_mesh engine_headers engine_mesh mod_intake_attach|1
+own|vamos|engine_belt engine_fan_mesh engine_headers engine_mesh intake_attach|1
+own|vectre|engine_belts engine_mesh|0
+own|verus|engine_mesh|0
+own|vigero3|engine_belt engine_cover engine_headers engine_mesh intake_attach|1
+own|vitello|deform_skinbone_001 deform_skinbone_002 deform_skinbone_003 deform_skinbone_004 engine_mesh|0
+own|vivanite|deform_skinbone_009 engine_belt engine_mesh|0
+own|vstr|engine_belt engine_mesh|0
+own|walton|engine_belt engine_fan_mesh engine_headers engine_mesh|0
+own|wastelander|engine_belt engine_mesh|0
+own|willard|engine_belt engine_mesh|0
+own|windsor2|engine_belt engine_mesh|0
+own|woodland|engine_belt engine_mesh|0
+own|xls|deform_skinbone_19 deform_skinbone_22 engine_belt engine_mesh|0
+own|yosemite|engine_belt engine_headers engine_mesh mod_intake_attach|1
+own|yosemite1500|engine_belt engine_fan_mesh engine_mesh|0
+own|youga2|engine_belt engine_mesh|0
+own|yougaxl|engine_belt engine_fan_mesh engine_mesh|0
+own|zion2|engine_belt engine_mesh|0
+own|zorrusso|engine_mesh|0

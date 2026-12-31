@@ -1,0 +1,17 @@
+# what the mod writes while you play
+mods/organdonor/garage_state.txt
+mods/organdonor/state.txt
+mods/organdonor/slots.txt
+mods/organdonor/sounds.txt
+mods/organdonor/designs.txt
+mods/organdonor/studio.txt
+mods/organdonor/pieces_off.txt
+mods/organdonor/stall.txt
+mods/organdonor/pictures/
+mods/organdonor/wraps/
+*.log
+# built by the setup
+mods/loose/
+setup/target/
+organdonor.recipe
+*.zip

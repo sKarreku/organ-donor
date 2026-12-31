@@ -1,0 +1,537 @@
+#   engine|model|maker|name|class|family|configuration (ours: labels.txt)|1: guessed from its torque
+#   plate|part|N   a vanity plate (Plate Text N): the garage's marks
+#   name|model|maker|name|class|family|configuration|guessed   every model the game's text names
+engine|akane|Declasse|Akane|Coupes & Sedans|V6|3.5 V6|1
+engine|aleutian|Vapid|Aleutian|SUVs & Pickups|V6|3.0 twin-turbo V6|0
+engine|allander|Karin|Allander|SUVs & Pickups|V6|3.5 V6|1
+engine|animus|Obey|Animus|Coupes & Sedans|V8|5.0 V8|1
+engine|arcturus|Dundreary|Arcturus (1993)|Coupes & Sedans|V8|5.0 V8|1
+engine|asterope2|Karin|Asterope GZ|Coupes & Sedans|I4|2.5 inline-four|0
+engine|astron|Pfister|Astron|SUVs & Pickups|V8|4.0 twin-turbo V8|0
+engine|baller2|Gallivanter|Baller|SUVs & Pickups|V8|5.0 supercharged V8|0
+engine|baller8|Gallivanter|Baller ST-D|SUVs & Pickups|V8|5.0 supercharged V8|0
+engine|banshee|Bravado|Banshee|Sports|V10|8.4 V10|0
+engine|bfinjection4||Bfinjection4||Flat-4|1.6 flat-four|0
+engine|blista2|Dinka|Blista (1985)|Coupes & Sedans|I4|1.6 inline-four|0
+engine|bogan|Bravado|Bogan|Coupes & Sedans|V6|3.5 V6|1
+engine|buccaneer|Albany|Buccaneer (1965)|Muscle|V8|7.0 V8|0
+engine|buffalo|Bravado|Buffalo (2007)|Coupes & Sedans|V8|5.7 V8|0
+engine|buffalo6|Bravado|Buffalo (2019)|Coupes & Sedans|V8|6.2 supercharged V8|0
+engine|carbonizzare|Grotti|Carbonizzare|Sports|V12|6.3 V12|0
+engine|cavalcade3|Albany|Cavalcade XL|SUVs & Pickups|V8|6.2 V8|0
+engine|chavosxs|Dinka|Chavos XS|Coupes & Sedans|V6|3.5 V6|1
+engine|cheetah2|Grotti|Cheetah (1995)|Sports Classics|V12|4.7 V12|0
+engine|chino|Dundreary|Chino (1965)|Muscle|V8|7.0 V8|0
+engine|comet7|Pfister|Comet S2|Sports|Flat-6|3.8 twin-turbo flat-six|0
+engine|cometretro|Pfister|Comet (1988)|Sports|Flat-6|3.3 turbo flat-six|0
+engine|coquette|Invetero|Coquette|Sports|V8|6.2 V8|0
+engine|coquette2|Invetero|Coquette (1964)|Sports Classics|V8|5.4 V8|0
+engine|coquette4|Invetero|Coquette D10|Sports|V8|5.5 flat-plane V8|0
+engine|cypher|Übermacht|Cypher|Coupes & Sedans|I6|3.0 twin-turbo inline-six|0
+engine|devanity|Albany|Devanity (1959)|Sports Classics|V8|6.2 V8|1
+engine|deviant|Schyster|Deviant (1972)|Muscle|V8|6.4 V8|0
+engine|dominator|Vapid|Dominator|Muscle|V8|5.0 V8|0
+engine|dominator7|Vapid|Dominator ASP|Coupes & Sedans|I4|2.3 turbo inline-four|0
+engine|dominator9|Vapid|Dominator GT|Muscle|V8|5.0 V8|0
+engine|dominatorclassic|Vapid|Dominator (1965)|Muscle|V8|4.7 V8|0
+engine|dorado|Bravado|Dorado|SUVs & Pickups|V8|5.0 V8|1
+engine|drafter|Obey|8F Drafter|Coupes & Sedans|V8|4.0 twin-turbo V8|0
+engine|dubsta|Benefactor|Dubsta|SUVs & Pickups|V8|4.0 twin-turbo V8|0
+engine|emerus|Progen|Emerus|Super|V8|4.0 twin-turbo V8|0
+engine|emperor|Albany|Emperor (1985)|Coupes & Sedans|V8|5.7 V8|0
+engine|feroci|Karin|Feroci (1998)|Coupes & Sedans|V8|5.0 V8|1
+engine|fr36||Fr36||V6|3.0 twin-turbo V6|0
+engine|furia||Furia||V12|6.5 V12|0
+engine|futo|Karin|Futo (1985)|Coupes & Sedans|I4|1.6 inline-four|0
+engine|gauntlet4|Bravado|Gauntlet Hellfire|Muscle|V8|6.2 supercharged V8|0
+engine|gauntlet5|Bravado|Gauntlet Custom (1969)|Muscle|V8|7.0 V8|0
+engine|granger|Declasse|Granger|SUVs & Pickups|V8|5.3 V8|0
+engine|granger3600lx|Declasse|Granger 3600LX|SUVs & Pickups|V8|6.0 V8|0
+engine|gresleyxt|Bravado|Gresley XT|SUVs & Pickups|V8|5.0 V8|1
+engine|greta||Greta||V8|5.0 V8|1
+engine|grouse|Willard|Grouse (1992)|Coupes & Sedans|V6|3.5 V6|1
+engine|growler|Pfister|Growler|Sports|Flat-6|4.0 flat-six|0
+engine|hellion|Annis|Hellion (1995)|SUVs & Pickups|V8|5.6 V8|0
+engine|hermes|Albany|Hermes (1950)|Coupes & Sedans|V8|6.0 V8|0
+engine|hustler|Vapid|Hustler (1932)|Coupes & Sedans|V8|5.0 V8|0
+engine|impaler5|Declasse|Impaler SZ (1995)|Coupes & Sedans|V8|5.7 V8|0
+engine|impaler6|Declasse|Impaler (1980)|Sports Classics|V8|6.6 V8|0
+engine|infernus2|Pegassi|Infernus (1996)|Sports Classics|V12|5.7 V12|0
+engine|intruder|Karin|Intruder|Coupes & Sedans|V6|3.5 V6|0
+engine|italirsx|Grotti|Itali RSX|Sports|V8|4.0 twin-turbo V8 hybrid|0
+engine|jubilee|Buckingham|Jubilee|Coupes & Sedans|V12|6.75 twin-turbo V12|0
+engine|jugular|Ocelot|Jugular|Sports|V8|5.0 supercharged V8|0
+engine|landstalker2|Dundreary|Landstalker XL|SUVs & Pickups|V6|3.5 twin-turbo V6|0
+engine|lasso|Willard|Lasso (1990)|Sports Classics|V6|3.5 V6|1
+engine|lowline|Vapid|Lowline|Coupes & Sedans|V8|5.0 V8|0
+engine|mambagt|Declasse|Mamba GT (1964)|Sports Classics|V8|4.7 V8|0
+engine|manana|Albany|Manana (1977)|Sports Classics|V8|7.5 V8|0
+engine|meritlx|Declasse|Impaler (2020)|Coupes & Sedans|V6|3.5 V6|1
+engine|minivan|Bravado|Sojourn|Vans & Buses|V6|3.8 V6|0
+engine|montagne|Vapid|Montagne|SUVs & Pickups|V6|3.5 V6|1
+engine|montagnepu|Vapid|Montagne Pickup|SUVs & Pickups|V8|5.0 V8|1
+engine|montagnexl|Vapid|Montagne XL|SUVs & Pickups|V6|3.5 V6|1
+engine|neon|Pfister|Neon|Sports|Electric|dual-motor electric|0
+engine|paragon||Paragon||W12|6.0 twin-turbo W12|0
+engine|parkland|Declasse|Parkland (1971)|Sports Classics|V8|5.0 V8|1
+engine|patriot3|Mammoth|Patriot (1992)|Emergency & Military|V8|6.5 turbo-diesel V8|0
+engine|penumbra|Maibatsu|Penumbra|Coupes & Sedans|I4|2.0 turbo inline-four|0
+engine|penumbraff|Maibatsu|Penumbra FF (1997)|Coupes & Sedans|I4|2.0 turbo inline-four|0
+engine|phoenix|Imponte|Phoenix (1977)|Muscle|V8|6.6 V8|0
+engine|picador|Declasse|Picador (1972)|SUVs & Pickups|V8|5.7 V8|0
+engine|pmp700|Schyster|PMP 700|Coupes & Sedans|V8|6.2 V8|1
+engine|primo|Albany|Primo|Coupes & Sedans|V6|3.8 V6|0
+engine|raiden|Coil|Raiden|Coupes & Sedans|Electric|dual-motor electric|0
+engine|reblagts|Übermacht|Rebla GTS|SUVs & Pickups|V8|4.4 twin-turbo V8|0
+engine|ruiner|Imponte|Ruiner (1982)|Muscle|V8|5.0 V8|0
+engine|schafter3|Benefactor|Schafter V12|Coupes & Sedans|V12|6.0 twin-turbo V12|0
+engine|schafters|Benefactor|Schafter S|Coupes & Sedans|V6|3.5 V6|1
+engine|schutzen|Benefactor|Schutzen|Coupes & Sedans|V8|4.0 twin-turbo V8|0
+engine|sentinelclassic2|Übermacht|Sentinel (1985)|Sports Classics|I4|2.3 inline-four|0
+engine|stallion||Stallion||V8|4.7 V8|0
+engine|stanier|Vapid|Stanier (1998)|Coupes & Sedans|V8|4.6 V8|0
+engine|stanier55|Vapid|Stanier (1955)|Sports Classics|V6|3.5 V6|1
+engine|stanierg2|Vapid|Stanier G2|Coupes & Sedans|V8|5.0 V8|1
+engine|sugoi|Dinka|Sugoi|Coupes & Sedans|I4|2.0 turbo inline-four|0
+engine|sultan|Emperor|Sultan|Coupes & Sedans|Flat-4|2.0 turbo flat-four|0
+engine|sungrazer||Sungrazer||V6|3.5 V6|1
+engine|tailgater2|Obey|Tailgater S|Coupes & Sedans|V6|3.0 turbo V6|0
+engine|tempesta|Pegassi|Tempesta|Super|V10|5.2 V10|0
+engine|thrax|Truffade|Thrax|Super|W16|8.0 quad-turbo W16|0
+engine|toros|Pegassi|Toros|SUVs & Pickups|V8|4.0 twin-turbo V8|0
+engine|transgressor||Transgressor||V8|5.0 V8|1
+engine|tulip|Declasse|Tulip (1972)|Muscle|V8|5.7 V8|0
+engine|tulip2|Declasse|Tulip M-100 (1978)|Muscle|V8|5.7 V8|0
+engine|vamos|Declasse|Vamos (1974)|Muscle|V8|5.0 V8|0
+engine|vectre|Emperor|Vectre|Coupes & Sedans|V8|5.0 V8|0
+engine|vigero3|Declasse|Vigero ZX Convertible|Coupes & Sedans|V8|6.2 V8|0
+engine|vitello|Pegassi|Vitello|Super|V12|6.5 V12|0
+engine|vivanite|Karin|Vivanite|Vans & Buses|V6|3.5 V6|1
+engine|vstr|Albany|V-STR|Coupes & Sedans|V8|6.2 supercharged V8|0
+engine|walton|Declasse|Walton (1981)|SUVs & Pickups|V8|5.7 V8|0
+engine|willard||Willard||V6|3.8 turbo V6|0
+engine|windsor2|Buckingham|Windsor Drop|Coupes & Sedans|V12|6.6 twin-turbo V12|0
+engine|woodland|Schyster|Woodland (1985)|Sports Classics|V8|5.9 V8|0
+name|wymankitcar||Wymankitcar||V8|5.0 V8|1
+engine|xls|Benefactor|XLS|SUVs & Pickups|V8|4.0 twin-turbo V8|0
+engine|yosemite|Declasse|Yosemite (1967)|SUVs & Pickups|V8|5.7 V8|0
+engine|zion2|Übermacht|APOC|Coupes & Sedans|I6|3.0 turbo inline-six|0
+engine|zorrusso||Zorrusso||V12|6.5 V12|0
+name|airtug|HVY|Airtug|Industrial & Utility|I4|2.0 inline-four|1
+name|akane|Declasse|Akane|Coupes & Sedans|V6|3.5 V6|1
+name|aleutian|Vapid|Aleutian|SUVs & Pickups|V6|3.0 twin-turbo V6|0
+name|allander|Karin|Allander|SUVs & Pickups|V6|3.5 V6|1
+name|alvinov1|Principe|Alvino V1|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|ambulance|Declasse|Ambulance|Emergency & Military|||1
+name|ambulance2|Declasse|Ambulance|Emergency & Military|V8|twin-turbo V8|1
+name|animus|Obey|Animus|Coupes & Sedans|V8|5.0 V8|1
+name|apc|Hauners|APC|Emergency & Military|V8|twin-turbo V8|1
+name|aphid|Bravado|Aphid|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|arcturus|Dundreary|Arcturus (1993)|Coupes & Sedans|V8|5.0 V8|1
+name|asterope2|Karin|Asterope GZ|Coupes & Sedans|I4|2.5 inline-four|0
+name|astron|Pfister|Astron|SUVs & Pickups|V8|4.0 twin-turbo V8|0
+name|baller2|Gallivanter|Baller|SUVs & Pickups|V8|5.0 supercharged V8|0
+name|baller8|Gallivanter|Baller ST-D|SUVs & Pickups|V8|5.0 supercharged V8|0
+name|banshee|Bravado|Banshee|Sports|V10|8.4 V10|0
+name|bison|Bravado|Bison|SUVs & Pickups|V8|5.0 V8|1
+name|bison1800|Bravado|Bison 1800|SUVs & Pickups|V8|5.0 V8|1
+name|bison3800|Bravado|Bison 3800|SUVs & Pickups|V8|twin-turbo V8|1
+name|bison4|Bravado|Bison (1995)|Off-Road|V8|5.0 V8|1
+name|bison900|Bravado|Bison 900 (1995)|SUVs & Pickups|V8|5.0 V8|1
+name|blazer4|Nagasaki|Street Blazer|Off-Road|I4|2.0 inline-four|1
+name|blista2|Dinka|Blista (1985)|Coupes & Sedans|I4|1.6 inline-four|0
+name|bobcatxl|Declasse|Bobcat XL (1984)|SUVs & Pickups|V8|5.0 V8|1
+name|bogan|Bravado|Bogan|Coupes & Sedans|V6|3.5 V6|1
+name|boxville|Brute|Boxville|Vans & Buses|V8|twin-turbo V8|1
+name|brigade|Hauners|Brigade|Emergency & Military|V8|twin-turbo V8|1
+name|buccaneer|Albany|Buccaneer (1965)|Muscle|V8|7.0 V8|0
+name|buffalo|Bravado|Buffalo (2007)|Coupes & Sedans|V8|5.7 V8|0
+name|buffalo6|Bravado|Buffalo (2019)|Coupes & Sedans|V8|6.2 supercharged V8|0
+name|bulldozer|HVY|Bulldozer|Industrial & Utility|V8|twin-turbo V8|1
+name|burrito|Declasse|Burrito (1998)|Vans & Buses|V8|5.0 V8|1
+name|caddy|Maibatsu|Caddy|Industrial & Utility|||1
+name|caddy2|Maibatsu|Caddy (1982)|Industrial & Utility|I4|2.0 inline-four|1
+name|caracara4x4|Vapid|Caracara 4x4|SUVs & Pickups|V8|5.0 V8|1
+name|carbonizzare|Grotti|Carbonizzare|Sports|V12|6.3 V12|0
+name|carbonrs|Nagasaki|Carbon RS|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|cargobob|Hauners|Cargobob|Emergency & Military|||1
+name|cavalcade3|Albany|Cavalcade XL|SUVs & Pickups|V8|6.2 V8|0
+name|chavosxs|Dinka|Chavos XS|Coupes & Sedans|V6|3.5 V6|1
+name|cheetah2|Grotti|Cheetah (1995)|Sports Classics|V12|4.7 V12|0
+name|chino|Dundreary|Chino (1965)|Muscle|V8|7.0 V8|0
+name|cliffhanger|Western|Cliffhanger (1972)|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|comet7|Pfister|Comet S2|Sports|Flat-6|3.8 twin-turbo flat-six|0
+name|cometretro|Pfister|Comet (1988)|Sports|Flat-6|3.3 turbo flat-six|0
+name|contender|Karin|Contender|SUVs & Pickups|V8|6.2 V8|1
+name|coquette|Invetero|Coquette|Sports|V8|6.2 V8|0
+name|coquette2|Invetero|Coquette (1964)|Sports Classics|V8|5.4 V8|0
+name|coquette4|Invetero|Coquette D10|Sports|V8|5.5 flat-plane V8|0
+name|crane|MTL|CR5013|Industrial & Utility|||1
+name|crawler|Canis|Crawler (1982)|SUVs & Pickups|I4|2.0 inline-four|1
+name|cypher|Übermacht|Cypher|Coupes & Sedans|I6|3.0 twin-turbo inline-six|0
+name|declasse500|Declasse|Bobcat 500 (1955)|SUVs & Pickups|V6|3.5 V6|1
+name|devanity|Albany|Devanity (1959)|Sports Classics|V8|6.2 V8|1
+name|deviant|Schyster|Deviant (1972)|Muscle|V8|6.4 V8|0
+name|dodo|Mammoth|Dodo|Planes|||1
+name|dominator|Vapid|Dominator|Muscle|V8|5.0 V8|0
+name|dominator7|Vapid|Dominator ASP|Coupes & Sedans|I4|2.3 turbo inline-four|0
+name|dominator9|Vapid|Dominator GT|Muscle|V8|5.0 V8|0
+name|dominatorbuggy|Vapid|Dominator Buggy (1967)|Off-Road|V8|5.0 V8|1
+name|dominatorclassic|Vapid|Dominator (1965)|Muscle|V8|4.7 V8|0
+name|dorado|Bravado|Dorado|SUVs & Pickups|V8|5.0 V8|1
+name|double|Dinka|Double-T|Motorcycles & Bicycles|||1
+name|drafter|Obey|8F Drafter|Coupes & Sedans|V8|4.0 twin-turbo V8|0
+name|dubsta|Benefactor|Dubsta|SUVs & Pickups|V8|4.0 twin-turbo V8|0
+name|elegy|Annis|Elegy (1990)|Sports|V8|5.0 V8|1
+name|emerus|Progen|Emerus|Super|V8|4.0 twin-turbo V8|0
+name|emperor|Albany|Emperor (1985)|Coupes & Sedans|V8|5.7 V8|0
+name|enduro|Dinka|Enduro (1972)|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|esskey|Principe|Esskey|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|fcr|Übermacht|FCR 1000|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|feroci|Karin|Feroci (1998)|Coupes & Sedans|V8|5.0 V8|1
+name|firetruk2|MTL|Pumper|Emergency & Military|V8|twin-turbo V8|1
+name|futo|Karin|Futo (1985)|Coupes & Sedans|I4|1.6 inline-four|0
+name|ganado|Vapid|Ganado (1970)|SUVs & Pickups|V8|5.0 V8|1
+name|gauntlet4|Bravado|Gauntlet Hellfire|Muscle|V8|6.2 supercharged V8|0
+name|gauntlet5|Bravado|Gauntlet Custom (1969)|Muscle|V8|7.0 V8|0
+name|golfcarthotrod|Vapid|Golfer (1932)|Industrial & Utility|I4|2.0 inline-four|1
+name|granger|Declasse|Granger|SUVs & Pickups|V8|5.3 V8|0
+name|granger3600lx|Declasse|Granger 3600LX|SUVs & Pickups|V8|6.0 V8|0
+name|gresleyxt|Bravado|Gresley XT|SUVs & Pickups|V8|5.0 V8|1
+name|grouse|Willard|Grouse (1992)|Coupes & Sedans|V6|3.5 V6|1
+name|growler|Pfister|Growler|Sports|Flat-6|4.0 flat-six|0
+name|guardiantx2|Vapid|Guardian TX2|Industrial & Utility|||1
+name|hellion|Annis|Hellion (1995)|SUVs & Pickups|V8|5.6 V8|0
+name|hermes|Albany|Hermes (1950)|Coupes & Sedans|V8|6.0 V8|0
+name|hustler|Vapid|Hustler (1932)|Coupes & Sedans|V8|5.0 V8|0
+name|impaler5|Declasse|Impaler SZ (1995)|Coupes & Sedans|V8|5.7 V8|0
+name|impaler6|Declasse|Impaler (1980)|Sports Classics|V8|6.6 V8|0
+name|infernus2|Pegassi|Infernus (1996)|Sports Classics|V12|5.7 V12|0
+name|intruder|Karin|Intruder|Coupes & Sedans|V6|3.5 V6|0
+name|iota|Maibatsu|Iota|Industrial & Utility|V8|6.2 V8|1
+name|italirsx|Grotti|Itali RSX|Sports|V8|4.0 twin-turbo V8 hybrid|0
+name|jubilee|Buckingham|Jubilee|Coupes & Sedans|V12|6.75 twin-turbo V12|0
+name|jugular|Ocelot|Jugular|Sports|V8|5.0 supercharged V8|0
+name|kamacho|Canis|Kamacho|SUVs & Pickups|V8|5.0 V8|1
+name|landstalker2|Dundreary|Landstalker XL|SUVs & Pickups|V6|3.5 twin-turbo V6|0
+name|lasso|Willard|Lasso (1990)|Sports Classics|V6|3.5 V6|1
+name|lazer|Hauners|P-996 LAZER|Emergency & Military|||1
+name|lectro|Principe|Lectro|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|lowline|Vapid|Lowline|Coupes & Sedans|V8|5.0 V8|0
+name|mambagt|Declasse|Mamba GT (1964)|Sports Classics|V8|4.7 V8|0
+name|manana|Albany|Manana (1977)|Sports Classics|V8|7.5 V8|0
+name|manchez|Maibatsu|Manchez|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|marshall|Vapid|Marshall|Off-Road|V8|twin-turbo V8|1
+name|maverick|Buckingham|Maverick|Helicopters|||1
+name|meritlx|Declasse|Impaler (2020)|Coupes & Sedans|V6|3.5 V6|1
+name|mesa|Canis|Mesa|Off-Road|V8|5.0 V8|1
+name|minivan|Bravado|Sojourn|Vans & Buses|V6|3.8 V6|0
+name|mobilityscooter|Maibatsu|Boomazoom|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|montagne|Vapid|Montagne|SUVs & Pickups|V6|3.5 V6|1
+name|montagnepu|Vapid|Montagne Pickup|SUVs & Pickups|V8|5.0 V8|1
+name|montagnexl|Vapid|Montagne XL|SUVs & Pickups|V6|3.5 V6|1
+name|moocher|Willard|Moocher (1983)|Vans & Buses|V8|6.2 V8|1
+name|mule|Maibatsu|Mule|Industrial & Utility|V8|twin-turbo V8|1
+name|neon|Pfister|Neon|Sports|Electric|dual-motor electric|0
+name|nightblade2|Western|Nightblade|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|nimbe|Nagasaki|Nimbe|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|nimbus|Buckingham|Nimbus|Planes|||1
+name|packer|MTL|Packer|Industrial & Utility|V8|twin-turbo V8|1
+name|parkland|Declasse|Parkland (1971)|Sports Classics|V8|5.0 V8|1
+name|patriot3|Mammoth|Patriot (1992)|Emergency & Military|V8|6.5 turbo-diesel V8|0
+name|penumbra|Maibatsu|Penumbra|Coupes & Sedans|I4|2.0 turbo inline-four|0
+name|penumbraff|Maibatsu|Penumbra FF (1997)|Coupes & Sedans|I4|2.0 turbo inline-four|0
+name|phoenix|Imponte|Phoenix (1977)|Muscle|V8|6.6 V8|0
+name|picador|Declasse|Picador (1972)|SUVs & Pickups|V8|5.7 V8|0
+name|pmp700|Schyster|PMP 700|Coupes & Sedans|V8|6.2 V8|1
+name|polmav|Buckingham|Police Maverick|Emergency & Military|||1
+name|primo|Albany|Primo|Coupes & Sedans|V6|3.8 V6|0
+name|raiden|Coil|Raiden|Coupes & Sedans|Electric|dual-motor electric|0
+name|rancher|Declasse|Rancher (1986)|SUVs & Pickups|V8|5.0 V8|1
+name|rebel|Karin|Rebel (1984)|SUVs & Pickups|I4|2.4 inline-four|0
+name|reblagts|Übermacht|Rebla GTS|SUVs & Pickups|V8|4.4 twin-turbo V8|0
+name|reclaimer|Vapid|Reclaimer|SUVs & Pickups|V8|5.0 V8|1
+name|reclaimerclassic|Vapid|Reclaimer (1970)|SUVs & Pickups|V8|5.0 V8|1
+name|rentalbus|Brute|Rental Bus|Vans & Buses|V8|twin-turbo V8|1
+name|rhino|Hauners|Rhino Tank|Emergency & Military|V8|twin-turbo V8|1
+name|riata|Vapid|Riata|SUVs & Pickups|V8|5.0 V8|1
+name|riataclassic|Vapid|Riata (1970)|SUVs & Pickups|V6|3.5 V6|1
+name|ridgway|Hauners|Ridgway|Emergency & Military|V8|twin-turbo V8|1
+name|riot|Brute|Police Riot|Emergency & Military|V8|twin-turbo V8|1
+name|ripley|Brute|Ripley|Industrial & Utility|V8|twin-turbo V8|1
+name|ruiner|Imponte|Ruiner (1982)|Muscle|V8|5.0 V8|0
+name|rumpo|Vapid|Rumpo|Vans & Buses|V8|5.0 V8|1
+name|sanchez|Maibatsu|Sanchez|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|sandking_4dr|Vapid|Sandking XL|SUVs & Pickups|V8|twin-turbo V8|1
+name|sandkingxt|Vapid|Sandking XT|SUVs & Pickups|V8|twin-turbo V8|1
+name|schafter3|Benefactor|Schafter V12|Coupes & Sedans|V12|6.0 twin-turbo V12|0
+name|schafters|Benefactor|Schafter S|Coupes & Sedans|V6|3.5 V6|1
+name|schutzen|Benefactor|Schutzen|Coupes & Sedans|V8|4.0 twin-turbo V8|0
+name|seasparrow|Nagasaki|Sea Sparrow|Helicopters|||1
+name|sentinelclassic2|Übermacht|Sentinel (1985)|Sports Classics|I4|2.3 inline-four|0
+name|sfb1000|Nagasaki|SFB 1000|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|shamal|Buckingham|Shamal|Planes|||1
+name|shifter|Vapid|Shifter|Vans & Buses|V8|5.4 V8|0
+name|shuttle|Vapid|Shuttle|Vans & Buses|V8|5.0 V8|1
+name|slamvan|Vapid|Slamvan (1956)|Coupes & Sedans|V8|5.0 V8|1
+name|sovereign107|Western|Sovereign 107|Motorcycles & Bicycles|I4|2.0 inline-four|1
+name|speedo|Vapid|Speedo|Vans & Buses|V8|5.0 V8|1
+name|spritz|Benefactor|Spritz|Vans & Buses|V6|3.5 V6|1
+name|squalo|Shitzu|Squalo|Boats|V8|twin-turbo V8|1
+name|stanier|Vapid|Stanier (1998)|Coupes & Sedans|V8|4.6 V8|0
+name|stanier55|Vapid|Stanier (1955)|Sports Classics|V6|3.5 V6|1
+name|stanierg2|Vapid|Stanier G2|Coupes & Sedans|V8|5.0 V8|1
+name|sugoi|Dinka|Sugoi|Coupes & Sedans|I4|2.0 turbo inline-four|0
+name|sultan|Emperor|Sultan|Coupes & Sedans|Flat-4|2.0 turbo flat-four|0
+name|supervolito|Buckingham|SuperVolito|Helicopters|||1
+name|swamp|Bravado|Swamp Blaster|Off-Road|V8|6.2 V8|1
+name|swift|Buckingham|Swift|Helicopters|||1
+name|taco|Brute|Taco Van|Vans & Buses|V8|twin-turbo V8|1
+name|tailgater2|Obey|Tailgater S|Coupes & Sedans|V6|3.0 turbo V6|0
+name|tao|Nagasaki|Tao|Boats|V8|6.2 V8|1
+name|tempesta|Pegassi|Tempesta|Super|V10|5.2 V10|0
+name|thrax|Truffade|Thrax|Super|W16|8.0 quad-turbo W16|0
+name|tiptruck|Declasse|D7700|Industrial & Utility|V8|twin-turbo V8|1
+name|toros|Pegassi|Toros|SUVs & Pickups|V8|4.0 twin-turbo V8|0
+name|trotter|Willard|Trotter (1995)|Vans & Buses|V8|twin-turbo V8|1
+name|tulip|Declasse|Tulip (1972)|Muscle|V8|5.7 V8|0
+name|tulip2|Declasse|Tulip M-100 (1978)|Muscle|V8|5.7 V8|0
+name|valkyrie|Buckingham|Valkyrie|Emergency & Military|||1
+name|vamos|Declasse|Vamos (1974)|Muscle|V8|5.0 V8|0
+name|vectre|Emperor|Vectre|Coupes & Sedans|V8|5.0 V8|0
+name|verus|Dinka|Verus|Off-Road|I4|2.0 inline-four|1
+name|vigero3|Declasse|Vigero ZX Convertible|Coupes & Sedans|V8|6.2 V8|0
+name|vitello|Pegassi|Vitello|Super|V12|6.5 V12|0
+name|vivanite|Karin|Vivanite|Vans & Buses|V6|3.5 V6|1
+name|volatus|Buckingham|Volatus|Helicopters|||1
+name|vstr|Albany|V-STR|Coupes & Sedans|V8|6.2 supercharged V8|0
+name|walton|Declasse|Walton (1981)|SUVs & Pickups|V8|5.7 V8|0
+name|wastelander|HVY|Wastelander|Off-Road|V8|twin-turbo V8|1
+name|windsor2|Buckingham|Windsor Drop|Coupes & Sedans|V12|6.6 twin-turbo V12|0
+name|woodland|Schyster|Woodland (1985)|Sports Classics|V8|5.9 V8|0
+name|xls|Benefactor|XLS|SUVs & Pickups|V8|4.0 twin-turbo V8|0
+name|yosemite|Declasse|Yosemite (1967)|SUVs & Pickups|V8|5.7 V8|0
+name|yosemite1500|Declasse|Yosemite 1500|SUVs & Pickups|V8|5.0 V8|1
+name|youga2|Bravado|Youga (1974)|Vans & Buses|V6|3.5 V6|1
+name|yougaxl|Bravado|Youga XL (1979)|Vans & Buses|V8|5.0 V8|1
+name|zion2|Übermacht|APOC|Coupes & Sedans|I6|3.0 turbo inline-six|0
+name|zombieb|Western|Zombie Bobber|Motorcycles & Bicycles|I4|2.0 inline-four|1
+plate|4170F104|1
+plate|309E748B|2
+plate|CFFF0415|3
+plate|33F0BA15|4
+plate|64D69B7C|5
+plate|A93F9F66|6
+plate|682943CE|7
+plate|DF435CD2|8
+plate|B1614270|9
+plate|41F4B501|10
+plate|BB9C59B7|11
+plate|46962325|12
+plate|591E18D5|13
+plate|F4DC8C49|14
+plate|5250BB9F|15
+plate|51ED1D57|16
+plate|70BB1424|17
+plate|4F4A689A|18
+plate|505EA691|19
+plate|DE7DC9E5|20
+plate|1B2793A7|21
+plate|1FDC2B01|22
+plate|89E62545|23
+plate|F25197FA|24
+plate|A129DD7C|25
+plate|6EA1D94E|26
+plate|1F6947CC|27
+plate|97BB4C15|28
+plate|F78C5EEF|29
+plate|8EF0E7D4|30
+plate|693E70E6|31
+plate|91BF245D|32
+plate|8C1B1CF2|33
+plate|D2349917|34
+plate|0D0816F0|35
+plate|BA11D3CD|36
+plate|75AE271C|37
+plate|195BDEED|38
+plate|EA957B08|39
+plate|42C08887|40
+plate|A71504F4|41
+plate|4877A8A3|42
+plate|C8A7D7D6|43
+plate|4E4A276E|44
+plate|9EE3B882|45
+plate|E6D19401|46
+plate|4E0CFAC4|47
+plate|905F7B9D|48
+plate|B9FC531A|49
+plate|8B1D66B0|50
+plate|84B63EE5|51
+plate|64D5EAB6|52
+plate|C5FFF21E|53
+plate|B60500D6|54
+plate|DD421988|55
+plate|E0B7E3AF|56
+plate|21F55BD0|57
+plate|495C6191|58
+plate|C118DE78|59
+plate|0A6D63A1|60
+plate|BF4415AF|61
+plate|590386C4|62
+plate|1E5E03F7|63
+plate|A68F04F6|64
+plate|11AA6D39|65
+plate|1D749C3B|66
+plate|F808D11C|67
+plate|9C9E344B|68
+plate|B79C5361|69
+plate|85222A6F|70
+plate|895FC7CE|71
+plate|589FC0DC|72
+plate|1A5C5481|73
+plate|781A9073|74
+plate|C2552B89|75
+plate|2799D248|76
+plate|ED9390E1|77
+plate|CE1669D1|78
+plate|2C75D94A|79
+plate|89402861|80
+plate|1FF837DC|81
+plate|E428A0F6|82
+plate|EA622953|83
+plate|DB71840B|84
+plate|E725DA1F|85
+plate|04D72583|86
+plate|1E53F20B|87
+plate|C4055D90|88
+plate|1E0603A6|89
+plate|5F4F9295|90
+plate|22E51474|91
+plate|CDDDC46F|92
+plate|429FE75E|93
+plate|D664BADA|94
+plate|35422AB1|95
+plate|7326E683|96
+plate|18761F53|97
+plate|E59B8ED2|98
+plate|7B01AAB8|99
+plate|E930912C|100
+plate|37100CF2|101
+plate|B7EEEA48|102
+plate|552030F6|103
+plate|9ED8357C|104
+plate|5A652347|105
+plate|A69496B4|106
+plate|C1D81BB9|107
+plate|655B82F9|108
+plate|5A4023A3|109
+plate|C4E630A1|110
+plate|5B3BC502|111
+plate|30F67ED5|112
+plate|85587D1E|113
+plate|2FDED113|114
+plate|946D38DE|115
+plate|92B7D492|116
+plate|99677795|117
+plate|C25810BA|118
+plate|DC7F01BB|119
+plate|1A0B1DA0|120
+plate|F5688842|121
+plate|156C4722|122
+plate|1DBE5A16|123
+plate|73FD2A2D|124
+plate|6738F1F0|125
+plate|FCDE967C|126
+plate|4052EE9C|127
+plate|66FD8BF4|128
+plate|85B0F625|129
+plate|5B29D383|130
+plate|AC770A82|131
+plate|E21521FE|132
+plate|5BDEBBAD|133
+plate|06FBFE51|134
+plate|0A4F841A|135
+plate|5A3E02F5|136
+plate|43F35F9F|137
+plate|5EF6A10B|138
+plate|37BB51CC|139
+plate|81265F58|140
+plate|6A46AB80|141
+plate|0EDFDB80|142
+plate|FCAA0736|143
+plate|785856EF|144
+plate|C54451FC|145
+plate|488EE545|146
+plate|E9462D0D|147
+plate|493A74AF|148
+plate|CFAA6B5E|149
+plate|E0B3C342|150
+plate|0F968783|151
+plate|BA087B2A|152
+plate|EA801514|153
+plate|8CB3FB2D|154
+plate|0ABE0E60|155
+plate|CEE1061D|156
+plate|A4508C4E|157
+plate|86F9D99B|158
+plate|54E7BEFC|159
+plate|1BA51465|160
+plate|7E87FD9E|161
+plate|05E22AF8|162
+plate|8D91558C|163
+plate|625BB4E5|164
+plate|C445693A|165
+plate|D6C40495|166
+plate|015A7906|167
+plate|BB5C0130|168
+plate|68DB090B|169
+plate|A2FEBA1C|170
+plate|EC29CC76|171
+plate|98D9AB7C|172
+plate|A39CBF12|173
+plate|F6A5DA00|174
+plate|61DB5F76|175
+plate|098A7F86|176
+plate|5777EC92|177
+plate|B57FBC52|178
+plate|F1303471|179
+plate|E40CA50B|180
+plate|A5EBAB97|181
+plate|F0868462|182
+plate|84F84831|183
+plate|C59A1B69|184
+plate|9E631FCD|185
+plate|E133E4E6|186
+plate|3FBEEF9E|187
+plate|EE2376DF|188
+plate|00E72559|189
+plate|5E11CD0A|190
+plate|8F1B5DFB|191
+plate|99BDF265|192
+plate|D201A25E|193
+plate|0BE45420|194
+plate|020F3037|195
+plate|83ADBBCC|196
+plate|9F209C3E|197
+plate|F1CF4FD9|198
+plate|8B1031A2|199
+plate|E0991F36|200
+plate|C4D52559|201
+plate|E041DD36|202
+plate|79478E26|203
+plate|797548DA|204
+plate|50131D75|205
+plate|A54EA1ED|206
+plate|36230795|207
+plate|459EDB26|208
+plate|C892BFD5|209
+plate|A7A0E165|210
+plate|17E76CAB|211
+plate|FAAE6D67|212
+plate|48903646|213
+plate|452FB4B5|214
+plate|8DE40A5A|215
+plate|85FFE6BB|216
+plate|43E9D8AA|217
+plate|2E415987|218
+plate|E6963E16|219

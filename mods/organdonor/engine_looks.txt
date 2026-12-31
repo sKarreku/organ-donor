@@ -1,0 +1,117 @@
+# (rows of the game's own tables; no pattern = its "Default" row, no tint = its plain one)
+look|Paint|Black|2EB0EA83|CAFC226F|||1A1A1C
+look|Paint|Grey|2EB0EA83|315EC5DF|||6E7276
+look|Paint|White|2EB0EA83|68BEF743|||E6E6E2
+look|Paint|Red|2EB0EA83|4010D266|||B5140F
+look|Paint|Orange|2EB0EA83|2CB33535|||E0641A
+look|Paint|Yellow|2EB0EA83|840C9CB8|||E8C31E
+look|Paint|Lime|2EB0EA83|27ED23A0|||86C232
+look|Paint|Green|2EB0EA83|28FDC2B4|||1E7A30
+look|Paint|Blue|2EB0EA83|5CCCB5BF|||1C55B0
+look|Paint|Purple|2EB0EA83|6EE08AB6|||6A389C
+look|Paint|Pink|2EB0EA83|BF747E13|||E2559C
+look|Gloss paint|Black|DECF3BE0|26400A11|||232323
+look|Gloss paint|White|DECF3BE0|68BEF743|||E6E6E2
+look|Gloss paint|Grey|DECF3BE0|890B94B9|83697767|890B94B9|6F7278
+look|Gloss paint|Red|DECF3BE0|4010D266|||B5140F
+look|Gloss paint|Bright red|DECF3BE0|D14AC950|B66AF745|D14AC950|D40000
+look|Gloss paint|Deep red|DECF3BE0|6F30EF9F|B66AF745|6F30EF9F|9C000E
+look|Gloss paint|Burnt orange|DECF3BE0|74D3E942|B66AF745|74D3E942|E05707
+look|Gloss paint|Yellow|DECF3BE0|840C9CB8|||E8C31E
+look|Gloss paint|Lime|DECF3BE0|E50CEF3E|B66AF745|8E0D33F5|98CC50
+look|Gloss paint|Green|DECF3BE0|28FDC2B4|||1E7A30
+look|Gloss paint|Forest green|DECF3BE0|712A3746|B66AF745|712A3746|2E5444
+look|Gloss paint|Racing green|DECF3BE0|8E0D33F5|B66AF745|8E0D33F5|04451A
+look|Gloss paint|Bright blue|DECF3BE0|E192DC65|83697767|E192DC65|006CAB
+look|Gloss paint|Ocean blue|DECF3BE0|33045BE2|83697767|33045BE2|006F9D
+look|Gloss paint|Steel blue|DECF3BE0|EA130BEC|B66AF745|EA130BEC|2C567A
+look|Gloss paint|Midnight blue|DECF3BE0|E03493B9|83697767|E03493B9|153951
+look|Satin paint|Black|DECF3BE0|26400A11|F9FEC5DD||202020
+look|Satin paint|Grey|D2521A58|315EC5DF|||6E7276
+look|Satin paint|White|D2521A58|68BEF743|||E6E6E2
+look|Satin paint|Red|D2521A58|4010D266|||B5140F
+look|Satin paint|Orange|D2521A58|2CB33535|||E0641A
+look|Satin paint|Yellow|D2521A58|840C9CB8|||E8C31E
+look|Satin paint|Green|D2521A58|28FDC2B4|||1E7A30
+look|Satin paint|Blue|D2521A58|5CCCB5BF|||1C55B0
+look|Satin paint|Purple|D2521A58|6EE08AB6|||6A389C
+look|Satin paint|Pink|D2521A58|BF747E13|||E2559C
+look|Matte paint|Black|95D0C30C|26400A11|||232323
+look|Matte paint|Deep black|95D0C30C|2A13D29A|||0D0D0D
+look|Matte paint|Grey|95D0C30C|315EC5DF|||6E7276
+look|Matte paint|White|95D0C30C|68BEF743|||E6E6E2
+look|Matte paint|Red|95D0C30C|4010D266|||B5140F
+look|Matte paint|Orange|95D0C30C|2CB33535|||E0641A
+look|Matte paint|Yellow|95D0C30C|840C9CB8|||E8C31E
+look|Matte paint|Lime|95D0C30C|27ED23A0|||86C232
+look|Matte paint|Green|95D0C30C|28FDC2B4|||1E7A30
+look|Matte paint|Blue|95D0C30C|5CCCB5BF|||1C55B0
+look|Matte paint|Purple|95D0C30C|6EE08AB6|||6A389C
+look|Matte paint|Pink|95D0C30C|BF747E13|||E2559C
+look|Anodized|Black|FEB1E8A5|B849AA9D|||2A2A2E
+look|Anodized|Red|FEB1E8A5|4010D266|||B5140F
+look|Anodized|Orange|FEB1E8A5|2CB33535|||E0641A
+look|Anodized|Yellow|FEB1E8A5|840C9CB8|||E8C31E
+look|Anodized|Lime|FEB1E8A5|27ED23A0|||86C232
+look|Anodized|Green|FEB1E8A5|28FDC2B4|||1E7A30
+look|Anodized|Blue|FEB1E8A5|5CCCB5BF|||1C55B0
+look|Anodized|Purple|FEB1E8A5|6EE08AB6|||6A389C
+look|Anodized|Pink|FEB1E8A5|BF747E13|||E2559C
+look|Bare metal|Stainless steel|17DB5111|E5194973|||B8BCC0
+look|Bare metal|Plain steel|30873903|C274C82D|||8A8C8E
+look|Bare metal|Black steel|90CADC00|1ECFC4CE|||3C3C3E
+look|Bare metal|Galvanized|A8107CDE|AF9CA27D|C813C99D||A9AFB2
+look|Bare metal|Black galvanized|A8107CDE|C274C82D|C813C99D||4A4C4E
+look|Bare metal|Black metal|28180412|26400A11|||2C2C2E
+look|Bare metal|Copper|C7891278|A1D46C55|||B8734A
+look|Bare metal|Brass|C7891278|E2A99479|||C2A24C
+look|Chrome and gold|Chrome|F63E35B8|42725904|||DFE3E6
+look|Chrome and gold|Satin chrome|8D7ED7F6|42725904|||B4B8BC
+look|Chrome and gold|Gold, 12 karat|C7891278|BEA78320|||D9C27A
+look|Chrome and gold|Gold, 18 karat|C7891278|EB51D41D|||DCB64E
+look|Chrome and gold|Gold, 22 karat|C7891278|57EE27A5|||E0AC38
+look|Chrome and gold|Gold, 24 karat|C7891278|289BDDA0|||E8A820
+look|Chrome and gold|Rose gold|C7891278|AA05EACB|||D99A7E
+look|Chrome and gold|Brushed gold, 12 karat|4D406C50|BEA78320|||D9C27A
+look|Chrome and gold|Brushed gold, 18 karat|4D406C50|EB51D41D|||DCB64E
+look|Chrome and gold|Brushed gold, 22 karat|4D406C50|57EE27A5|||E0AC38
+look|Chrome and gold|Brushed gold, 24 karat|4D406C50|289BDDA0|||E8A820
+look|Chrome and gold|Turned gold, 12 karat|266F2E8A|BEA78320|A6E6C4A2||D9C27A
+look|Chrome and gold|Turned gold, 18 karat|266F2E8A|EB51D41D|A6E6C4A2||DCB64E
+look|Chrome and gold|Turned gold, 22 karat|266F2E8A|57EE27A5|A6E6C4A2||E0AC38
+look|Chrome and gold|Turned gold, 24 karat|266F2E8A|289BDDA0|A6E6C4A2||E8A820
+look|Carbon|Plain, gloss|94C01009|73796693|1F15F074||26282A
+look|Carbon|Plain, dry|F795D4A3|73796693|CE0075E0||26282A
+look|Carbon|Twill, gloss|1B50CD93|73796693|1F15F074||26282A
+look|Carbon|Twill, matte|1B50CD93|73796693|CE0075E0||26282A
+look|Carbon|Forged, gloss|93C7AD5A|73796693|1F15F074||26282A
+look|Carbon|Forged, dry|93C7AD5A|73796693|CE0075E0||26282A
+look|Carbon|Large forged, gloss|ABDB5280|73796693|1F15F074||26282A
+look|Carbon|Large forged, dry|ABDB5280|73796693|CE0075E0||26282A
+look|Plastic|Black|E9B9DA2A|9DC48778|||2F2C2C
+look|Plastic|Shiny black|5223C567|2A13D29A|||0D0D0D
+look|Plastic|White|E9B9DA2A|68BEF743|||E6E6E2
+look|Plastic|Red|E9B9DA2A|4010D266|||B5140F
+look|Plastic|Orange|E9B9DA2A|2CB33535|||E0641A
+look|Plastic|Purple|E9B9DA2A|6EE08AB6|||6A389C
+look|Plastic|Pink|E9B9DA2A|BF747E13|||E2559C
+look|Silicone|Black|172AA1F5|CAFC226F|||1A1A1C
+look|Silicone|Grey|172AA1F5|315EC5DF|||6E7276
+look|Silicone|White|172AA1F5|68BEF743|||E6E6E2
+look|Silicone|Red|172AA1F5|4010D266|||B5140F
+look|Silicone|Orange|172AA1F5|2CB33535|||E0641A
+look|Silicone|Yellow|172AA1F5|840C9CB8|||E8C31E
+look|Silicone|Green|172AA1F5|28FDC2B4|||1E7A30
+look|Silicone|Blue|172AA1F5|5CCCB5BF|||1C55B0
+look|Silicone|Purple|172AA1F5|6EE08AB6|||6A389C
+look|Silicone|Pink|172AA1F5|BF747E13|||E2559C
+look|Rubber|Black|61FAEDD6|5015ED7C|||181C18
+look|Rubber|Red|61FAEDD6|4010D266|||B5140F
+look|Rubber|Pink|61FAEDD6|BF747E13|||E2559C
+look|Heat wrap|Black|CE37DCFE|A4A56FB8|||161D21
+look|Heat wrap|Charcoal|996EFF4D|53A79C05|||1F1F1F
+look|Heat wrap|Brown|996EFF4D|DE85C472|||383430
+look|Heat wrap|Rust|CE37DCFE|B4DF1274|||AD5521
+look|Heat wrap|Olive|CE37DCFE|2A5189AD|||3D4C3D
+look|Heat wrap|Red|CE37DCFE|4010D266|||B5140F
+look|Heat wrap|Blue|CE37DCFE|5CCCB5BF|||1C55B0

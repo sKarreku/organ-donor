@@ -1,0 +1,293 @@
+diff --git a/test/harness.cpp b/test/harness.cpp
+index 394121f..a3fefe1 100644
+--- a/test/harness.cpp
++++ b/test/harness.cpp
+@@ -381,11 +381,18 @@ int wmain(int argc, wchar_t** argv) {
+     std::wstring image = dir + sep + (argc > 2 ? argv[2] : L"victory-image-test.dll");
+     const wchar_t* exe = argc > 3 ? argv[3] : nullptr;
+     if (exe && !CopyFileW(image.c_str(), exe, FALSE)) { printf("FAIL: could not copy the stand-in to the original executable's path\n"); return 1; }
++    // HARNESS_ORDER=late: the stand-in is mapped and its imports bound before the loader loads, as larp-more-better
++    // (0.6.x) does with plain .dll mods; the loader finds it in the module list and hooks the files at once
++    wchar_t order[8] = {};
++    GetEnvironmentVariableW(L"HARNESS_ORDER", order, 8);
++    const bool lateLoad = wcscmp(order, L"late") == 0;
++    HMODULE game = lateLoad ? LoadLibraryW(image.c_str()) : nullptr;
++    if (lateLoad && !game) { printf("FAIL: the stand-in image did not load\n"); return 1; }
+     if (!LoadLibraryW((dir + sep + L"vicerpf_mods.dll").c_str())) { printf("FAIL: vicerpf_mods.dll did not load\n"); return 1; }
+     // listed at load, removed before the game opens it (an uninstall while the game runs)
+     DeleteFileW((dir + sep + L"rpf" + sep + L"gone.rpf").c_str());
+     DeleteFileW((dir + sep + L"rpf" + sep + addedGone).c_str());
+-    HMODULE game = LoadLibraryW(image.c_str());
++    if (!lateLoad) game = LoadLibraryW(image.c_str());
+     if (!game) { printf("FAIL: the stand-in image did not load\n"); return 1; }
+     using Open = HANDLE (*)(const wchar_t*);
+     auto open = reinterpret_cast<Open>(GetProcAddress(game, "openIt"));
+@@ -592,8 +599,11 @@ int wmain(int argc, wchar_t** argv) {
+                            logLines(log, "prop_res.zdr: not used: the game's file of that name is a resource") == 1 &&
+                            logLines(log, "prop_wrong.zdr: not added: the game refused it") == 1 && logLines(log, "prop_wrong.zdr: added") == 0 &&
+                            logLines(log, "late_d.zld: replaces the game's") == 1));
+-    // the entry point's bytes as the file has them, and the start-up behind it hooked instead
+-    bool entryOk = entryKept(game, image) && logLines(log, "left as it is; the start-up it goes on to, at ") == 1;
++    // the entry point's bytes as the file has them, and the start-up behind it hooked instead (late: nothing hooked
++    // there, the files hooked at once since the image's imports were bound)
++    bool entryOk = entryKept(game, image) &&
++                   (lateLoad ? logLines(log, "left as it is; the start-up it goes on to, at ") == 0 && logLines(log, "its import slots are bound already") == 1
++                             : logLines(log, "left as it is; the start-up it goes on to, at ") == 1);
+     bool ok = entryOk && a == "MOD" && d == "MOD" && b == "OTHER" && s == "STORE" && p == "PACKSTORE" && g == "GAMEGONE" && patched == wantOff && hostOk && readsOk && looseOk && listOk && attributesOk;
+     printf("%s: common.rpf read %s (with a drive %s), other.rpf read %s, the store read %s, the pack's store of that name read %s, a rebuilt file removed after load read %s, signature check %s",
+            ok ? "PASS" : "FAIL", a.c_str(), d.c_str(), b.c_str(), s.c_str(), p.c_str(), g.c_str(), patched ? "off" : "on");
+@@ -606,6 +616,7 @@ int wmain(int argc, wchar_t** argv) {
+     printf("; an added archive read %s, attributes %s%s, asking for them %s", an.c_str(), wrong.empty() ? "right" : "WRONG", wrong.c_str(),
+            quiet ? "logged nothing" : "LOGGED an open");
+     printf("; the entry point's bytes %s", entryOk ? "kept" : "CHANGED (or the start-up not hooked)");
++    if (lateLoad) printf("; the image mapped before the loader (late)");
+     printf("\n");
+     return ok ? 0 : 1;
+ }
+diff --git a/vicerpf_mods.cpp b/vicerpf_mods.cpp
+index f4e4e63..704529b 100644
+--- a/vicerpf_mods.cpp
++++ b/vicerpf_mods.cpp
+@@ -19,6 +19,7 @@
+ #include <MinHook.h>
+ #include <algorithm>
+ #include <atomic>
++#include <bitset>
+ #include <cstdio>
+ #include <cstdint>
+ #include <cstring>
+@@ -26,6 +27,7 @@
+ #include <memory>
+ #include <mutex>
+ #include <map>
++#include <set>
+ #include <string>
+ #include <unordered_map>
+ #include <utility>
+@@ -956,6 +958,19 @@ struct StreamFile {
+ std::map<uint32_t, ULONGLONG> g_lastOfType;
+ constexpr ULONGLONG kQuietMs = 2000;
+ std::vector<StreamFile> g_stream;
++// The game registers hundreds of thousands of files at start, and nearly all of them are nobody's here. With a thousand loose
++// files a walk through them for each cost seconds, so these say when there's nothing to walk for (all under g_streamLock):
++// the types the loose files have; their names, by the low bits of both hashes (a bit may be another name's, a name without
++// its bit is none of ours); and the types of those the game doesn't have yet (one too many only costs a walk, see addNew).
++std::vector<uint32_t> g_types, g_waiting;
++std::bitset<1 << 18> g_names;
++size_t nameBit(uint64_t hash) { return static_cast<size_t>(hash & (g_names.size() - 1)); }
++void once(std::vector<uint32_t>& types, uint32_t type) {
++    if (std::find(types.begin(), types.end(), type) == types.end()) types.push_back(type);
++}
++void waits(const StreamFile& f) {
++    if (f.ready && !f.added && !f.stock) once(g_waiting, f.type);
++}
+ using RegisterFn = uint32_t* (*)(uint32_t*, uint32_t);
+ using CollectionFn = void* (*)(void*, uint32_t);
+ using StartupFn = uint64_t (*)();
+@@ -1004,7 +1019,7 @@ std::wstring looseResourceProblem(const std::wstring& file) {
+     return {};
+ }
+ 
+-void findStreamFiles(const std::wstring& dir) {
++void findStreamFiles(const std::wstring& dir, std::set<std::wstring>& names) {
+     WIN32_FIND_DATAW fd;
+     HANDLE h = FindFirstFileW((dir + kSep + L"*").c_str(), &fd);
+     if (h == INVALID_HANDLE_VALUE) return;
+@@ -1012,25 +1027,25 @@ void findStreamFiles(const std::wstring& dir) {
+         std::wstring n = fd.cFileName;
+         if (n == L"." || n == L"..") continue;
+         if (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) {
+-            findStreamFiles(dir + kSep + n);
++            findStreamFiles(dir + kSep + n, names);
+             continue;
+         }
+-        bool taken = false;
+-        for (auto& s : g_stream) taken = taken || lower(s.file.substr(s.file.find_last_of(kSep) + 1)) == lower(n);
++        const bool taken = names.count(lower(n)) != 0;
+         // the game copies the path into 256 bytes: a longer one loses its extension, and so its type
+         const bool tooLong = utf8(dir + kSep + n).size() > 255;
+         const std::wstring bad = taken ? std::wstring() : tooLong ? L"path too long for the game (255 bytes)" : looseResourceProblem(dir + kSep + n);
+         if (taken) logf(L"stream %s: an earlier mod has a file of that name; the first mod's is used", (dir + kSep + n).c_str());
+         else if (!bad.empty()) logf(L"stream %s: not used: %s", (dir + kSep + n).c_str(), bad.c_str());
+-        else g_stream.push_back({dir + kSep + n, utf8(dir + kSep + n)});
++        else g_stream.push_back({dir + kSep + n, utf8(dir + kSep + n)}), names.insert(lower(n));
+     } while (FindNextFileW(h, &fd));
+     FindClose(h);
+ }
+ 
+ void findStream() {
++    std::set<std::wstring> names;  // of the files taken so far, in small letters
+     for (auto& mod : subfolders(g_looseRoot))
+         for (auto& mount : subfolders(g_looseRoot + kSep + mod))
+-            if (lower(mount) == L"stream") findStreamFiles(g_looseRoot + kSep + mod + kSep + mount);
++            if (lower(mount) == L"stream") findStreamFiles(g_looseRoot + kSep + mod + kSep + mount, names);
+     if (!g_stream.empty()) logf(L"stream: %zu loose streamed files", g_stream.size());
+ }
+ 
+@@ -1050,6 +1065,8 @@ void streamPrepare() {
+         std::lock_guard<std::mutex> lock(g_streamLock);  // vicerpf_stream_files may read them from another thread
+         f.handle = handle, f.type = type, f.hash = hash, f.hash64 = hash64, f.resource = g_asksResource && vcall<bool>(raw, kIsResource, handle);
+         f.ready = true;
++        once(g_types, f.type), waits(f);
++        g_names.set(nameBit(f.hash)), g_names.set(nameBit(f.hash64));
+         logf(L"stream %s: type %u, hash %08X, key %016llX, handle %08X", f.file.c_str(), f.type, f.hash, f.hash64, f.handle);
+     }
+ }
+@@ -1076,10 +1093,18 @@ bool stillRegistered(const StreamFile& f) {
+ // registered nothing of may have no store yet, so its files wait. The caller holds g_streamLock.
+ void addNew(ULONGLONG quiet) {
+     const ULONGLONG now = GetTickCount64();
++    const auto isQuiet = [&](uint32_t type) {
++        auto last = g_lastOfType.find(type);
++        return last != g_lastOfType.end() && now - last->second >= quiet;
++    };
++    if (std::none_of(g_waiting.begin(), g_waiting.end(), isQuiet)) return;
++    g_waiting.clear();
+     for (auto& f : g_stream) {
+         if (!f.ready || f.added || f.stock) continue;
+-        auto last = g_lastOfType.find(f.type);
+-        if (last == g_lastOfType.end() || now - last->second < quiet) continue;
++        if (!isQuiet(f.type)) {
++            waits(f);
++            continue;
++        }
+         uint32_t index = kRefused;
+         g_register(&index, f.handle);
+         if (index == kRefused) {
+@@ -1108,6 +1133,7 @@ uint64_t hkStartupSets() {
+         if (!g_storeOf || !(f.added || f.stock) || f.slot == kNoSlot || stillRegistered(f)) continue;
+         f.index = kRefused, f.slot = kNoSlot;
+         if (f.added) f.added = f.stock = f.kept = false;
++        waits(f);
+     }
+     addNew(0);
+     return r;
+@@ -1124,12 +1150,11 @@ uint32_t* hkRegister(uint32_t* out, uint32_t handle) {
+         if (void* coll = g_collection(*g_registry, handle)) {
+             type = vcall<uint32_t>(coll, kFileType, handle);
+             std::lock_guard<std::mutex> lock(g_streamLock);
+-            bool ours = false;
+-            for (auto& f : g_stream) ours = ours || (f.ready && f.type == type);
+-            if (ours) {  // the hashes only for a type a loose file has: the models alone are 163,000 calls
++            if (std::find(g_types.begin(), g_types.end(), type) != g_types.end()) {  // the hashes only for a type a loose file has: the models alone are 163,000 calls
+                 const uint32_t hash = vcall<uint32_t>(coll, kHash32, handle);
+                 const uint64_t hash64 = vcall<uint64_t>(coll, kHash64, handle);
+-                for (auto& f : g_stream) {
++                const bool named = (hash && g_names[nameBit(hash)]) || (hash64 && g_names[nameBit(hash64)]);
++                if (named) for (auto& f : g_stream) {
+                     if (!f.ready || f.type != type || !((hash && f.hash == hash) || (hash64 && f.hash64 == hash64))) continue;
+                     // The game keeps the first index of a name it has and drops the second handle, but it stops (int3) if that
+                     // file is loaded just then. So it isn't asked again: a second session load and a later pack come here.
+@@ -1172,6 +1197,7 @@ uint32_t* hkRegister(uint32_t* out, uint32_t handle) {
+             if (!before) logf(L"stream %s: replaces the game's (archive handle %08X)", swapped->file.c_str(), original);
+         } else if (swapped) {
+             swapped->stock = before;
++            waits(*swapped);
+             if (*out != kRefused) {  // else the game has no store for the type yet: the loose file stays for the next time
+                 swapped->ready = false;
+                 logf(L"stream %s: not used: the game refused it (made for another version of the game?); the game's own is kept", swapped->file.c_str());
+@@ -1353,7 +1379,18 @@ bool allSigned() {
+     return true;
+ }
+ 
+-void install(uint8_t* base, bool bound = false) {
++// Whether the import slot at `rva` of the image at `base` (`size` bytes) is filled: a bound slot holds the address
++// of a function outside the image; an unbound one holds the RVA of its name (inside the image) or 0.
++bool slotFilled(const uint8_t* base, size_t size, DWORD rva) {
++    if (!rva || size_t(rva) + 8 > size) return false;
++    uintptr_t v = *reinterpret_cast<const uintptr_t*>(base + rva);
++    uintptr_t b = reinterpret_cast<uintptr_t>(base);
++    return v >= 0x10000 && (v < b || v >= b + size);
++}
++
++// mappedSize: the image was in the process before this DLL loaded (see DllMain), `mappedSize` bytes. Its imports
++// are hooked now if the layer has bound them already, else at its entry point as for a notification.
++void install(uint8_t* base, bool bound = false, size_t mappedSize = 0) {
+     g_base = base;
+     logf(L"game image at %p", base);
+     readLayout(base);
+@@ -1361,6 +1398,10 @@ void install(uint8_t* base, bool bound = false) {
+         logf(L"no entry point found: nothing hooked");
+         return;
+     }
++    if (mappedSize) {
++        bound = slotFilled(base, mappedSize, g_slotW) && (!g_slot2 || slotFilled(base, mappedSize, g_slot2));
++        logf(L"the game image was loaded before this loader: its import slots are %s", bound ? L"bound already, so the files are hooked now (no game code has run)" : L"not bound yet, so its entry point is hooked");
++    }
+     g_signatureOn = allSigned();
+     if (!g_signatureOn) patchSignatureCheck(base);
+     if (MH_Initialize() != MH_OK) {
+@@ -1422,16 +1463,51 @@ bool namesGamePdb(const uint8_t* base, size_t size) {
+ #endif
+ }
+ 
+-VOID CALLBACK onDll(ULONG reason, const NotifyData* d, PVOID) {
+-    if (reason != 1 || g_done || !d->BaseDllName || !d->BaseDllName->Buffer || d->SizeOfImage < (64u << 20)) return;  // 1: loaded
+-    size_t len = d->BaseDllName->Length / sizeof(wchar_t);
+-    bool title = namesGamePdb(static_cast<const uint8_t*>(d->DllBase), d->SizeOfImage);
++// Whether the image `name` (`len` characters, no folder) at `base`, `size` bytes, is the title.
++bool isTitle(const wchar_t* name, size_t len, const uint8_t* base, size_t size) {
++    if (size < (64u << 20)) return false;
++    if (namesGamePdb(base, size)) return true;
+     for (const wchar_t* p : kImagePrefixes)
+-        title = title || (len >= wcslen(p) && _wcsnicmp(d->BaseDllName->Buffer, p, wcslen(p)) == 0);
+-    if (!title || g_done.exchange(true)) return;
++        if (name && len >= wcslen(p) && _wcsnicmp(name, p, wcslen(p)) == 0) return true;
++    return false;
++}
++
++VOID CALLBACK onDll(ULONG reason, const NotifyData* d, PVOID) {
++    if (reason != 1 || g_done || !d->BaseDllName || !d->BaseDllName->Buffer) return;  // 1: loaded
++    if (!isTitle(d->BaseDllName->Buffer, d->BaseDllName->Length / sizeof(wchar_t), static_cast<const uint8_t*>(d->DllBase), d->SizeOfImage)) return;
++    if (g_done.exchange(true)) return;
+     install(static_cast<uint8_t*>(d->DllBase));
+ }
+ 
++// The title's image if a layer mapped it before this DLL loaded, else null; its size in `size`. larp-more-better
++// (0.6.x) loads plain .dll mods only once it has mapped the title and bound its imports, right before the title
++// runs, so no load notification comes for it. Walked from the PEB's module list: this runs in DllMain, under the
++// loader lock, so the list holds still.
++uint8_t* mappedTitle(size_t& size) {
++    auto peb = reinterpret_cast<PEB*>(NtCurrentTeb()->ProcessEnvironmentBlock);
++    if (!peb || !peb->Ldr) return nullptr;
++    LIST_ENTRY* head = &peb->Ldr->InMemoryOrderModuleList;
++    for (LIST_ENTRY* l = head->Flink; l && l != head; l = l->Flink) {
++        auto e = CONTAINING_RECORD(l, LDR_DATA_TABLE_ENTRY, InMemoryOrderLinks);
++        auto base = static_cast<uint8_t*>(e->DllBase);
++        size_t sz = static_cast<ULONG>(reinterpret_cast<ULONG_PTR>(e->Reserved3[1]));  // SizeOfImage, after EntryPoint
++        if (!base || base == reinterpret_cast<uint8_t*>(GetModuleHandleW(nullptr))) continue;
++        const wchar_t* name = nullptr;
++        size_t len = 0;
++        if (e->FullDllName.Buffer) {
++            size_t full = e->FullDllName.Length / sizeof(wchar_t), at = full;
++            while (at && e->FullDllName.Buffer[at - 1] != L'\x5C' && e->FullDllName.Buffer[at - 1] != L'/') at--;
++            name = e->FullDllName.Buffer + at;
++            len = full - at;
++        }
++        if (isTitle(name, len, base, sz)) {
++            size = sz;
++            return base;
++        }
++    }
++    return nullptr;
++}
++
+ }  // namespace
+ 
+ // Who else changes what the game reads, said once at the start: ragetools' or_loader.dll beside this one
+@@ -1486,6 +1562,15 @@ BOOL WINAPI DllMain(HINSTANCE inst, DWORD reason, void*) {
+         install(exe, true);
+         return TRUE;
+     }
++    // A layer that loads mods once the title is mapped (larp-more-better): it is in the module list already
++    size_t mappedSize = 0;
++    if (uint8_t* title = mappedTitle(mappedSize)) {
++        if (!g_done.exchange(true)) {
++            logf(L"the game image is loaded already (the layer loads mods after mapping it): set up now");
++            install(title, false, mappedSize);
++        }
++        return TRUE;
++    }
+     // The layers load mods before they map the title image
+     auto reg = reinterpret_cast<Register>(GetProcAddress(GetModuleHandleW(L"ntdll.dll"), "LdrRegisterDllNotification"));
+     PVOID cookie = nullptr;

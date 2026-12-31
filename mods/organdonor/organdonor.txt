@@ -1,0 +1,46 @@
+# ORGAN DONOR: settings. Edit freely, the game reads this file when it starts.
+# One setting per line, name|value. A line that starts with # is only text: take the # away to use it.
+
+# ---- the garage
+# garage|x,y,z|radius|name      where the workshop's bay is: in a car within that many metres, stopped, hold E (or d-pad right)
+garage|-6481.86,3621.34,5.87|3.5|Abandoned Garage
+
+# How many metres around the garage nobody and no car of the game's own turns up (5 to 60; 0: as the game has it)
+garage_calm|20
+
+# ---- prices, paid from your BuckMe account (1: it costs money, 0: free)
+# upgrade_prices: tune, turbos and superchargers, brakes, weight, steering; engine_prices: engines, gearboxes, drivetrains
+# (your own parts, paint, body parts and registering the car are always free)
+upgrade_prices|1
+engine_prices|1
+# garage_prices|base|k|drivetrain   an engine costs base + k x (its peak torque in Nm) squared; then a drivetrain swap
+garage_prices|2000|0.25|12000
+
+# ---- a trunk (loadout and storage) for cars the game refuses one: trunk|model|weapon places (2, 4, 6 or 10)
+trunk|ambulance|10
+trunk|ambulance2|10
+trunk|boxville|10
+
+# ---- switches: take the # away to turn that thing OFF
+#engine_models|0        cars go on showing their own engine under the hood
+#engine_bay|0           battery, hoses and air box stay in, whatever engine goes in
+#engine_dents|0         a swapped engine and its turbos stay straight whatever happens to the car
+#engine_look|0          a swapped engine is drawn without the car's own colours
+#engine_colours|0       no colours for the parts of an engine
+#engine_kits|0          turbos and superchargers are only heard and felt, not seen
+#turbo_places|0         turbos only ever stand beside the engine
+#sound_page|0           no page "Sound & flames"
+#remove_parts|0         no page "Remove parts"
+#studio|0               a plain panel instead of the menu in the dark studio
+#studio_pictures|0      no small pictures of the studio are kept (organdonor\pictures, the newest 40)
+#garage_sounds|0        no sounds when the menu opens
+#garage_radio|0         the car's radio goes silent in the garage menu
+#clock_stops|0          the time of day goes on while the garage menu is open
+#item_types|0           the game's list of object kinds keeps its own size (then not every engine model has room)
+
+# ---- fine tuning
+#studio_far|45          how far the garage menu's camera sees, in metres (0: as far as the game's own)
+#studio_height|60       how many metres above the garage the studio is put up (20 to 400)
+#garage_quiet|97        how much of the noise outside stays outside while the menu is open, in %
+#garage_marker|style|icon|colour|modifier      the garage's marker on the map (0: none)
+#garage_desc|text       the phrase after its name on the map (-: none)
