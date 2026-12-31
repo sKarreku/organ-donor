@@ -23,9 +23,7 @@ A mod by **sKarreku** · [YouTube](https://www.youtube.com/@sKarreku)
 - Take off the hood, bumpers, doors or headlights
 - Fit the parts the game's own mod shops have for your car, all from one menu
 - Take a car apart and keep the parts for your next build
-- Launch it from a standstill and get your 0-100 km/h time
 - Register the car for free, and it shows up in Scooter Bros like any other car you own
-- Own an ambulance, with your loadout and stash in the back
 
 Your builds are still there after you save and quit.
 
