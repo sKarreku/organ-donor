@@ -1467,11 +1467,12 @@ dependencies = [
 
 [[package]]
 name = "organdonor-setup"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "anyhow",
  "bcpack-rs",
  "eframe",
+ "miniz_oxide 0.9.1",
  "png",
  "rayon",
  "rfd",

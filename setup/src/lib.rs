@@ -9,6 +9,7 @@ pub mod badge;
 pub mod install;
 pub mod port;
 pub mod tex;
+pub mod update;
 
 use anyhow::{anyhow, bail, ensure, Context, Result};
 use serde::{Deserialize, Serialize};

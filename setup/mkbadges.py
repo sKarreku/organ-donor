@@ -21,5 +21,5 @@ for name, (ca, cr, at) in G.B.items():
     pal, flat = G.flat_colours(A[y0:y1, x0:x1], inside[y0:y1, x0:x1]); metal = [i for i, c in enumerate(pal) if np.linalg.norm(c - ground) < 26]
     if not metal: pal = np.vstack([pal, ground[None]]).astype(np.float32); metal = [len(pal) - 1]
     R['cars'].append(dict(name=name + '_badge', colours=key(ca), relief=key(cr), at=[px, py], thr=thr, disc=[at[0] * w, at[1] * h, at[2] * w] if len(at) > 2 else None, oval=[*map(float, oval[0]), *map(float, oval[1]), float(oval[2])] if oval else None, palette=[[float(v) for v in p] for p in pal], metal=[int(i) for i in metal], hair=[255, 255, 255] if name == '60D20B39' else None))
-X = pickle.load(open(need, 'rb')); have = {c['name'][:-6] for c in R['cars']}; R['makers'] = [dict(name='%08X' % k, logo=v[0][:16]) for k, v in sorted(X.items()) if '%08X' % k not in have]
+X = pickle.load(open(need, 'rb')); R['makers'] = [dict(name='%08X' % k, logo=v[0][:16]) for k, v in sorted(X.items())]      # (all of them: the pop-up and the menu's head draw the plain logo, also where the cars wear a badge)
 json.dump(R, open(out, 'w'), indent=0); print(len(R['cars']), 'badges of cars,', len(R['makers']), 'logos,', sum(1 for c in R['cars'] if c['oval']), 'ellipses, colours', sorted(len(c['palette']) for c in R['cars']))

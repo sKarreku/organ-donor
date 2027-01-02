@@ -1,9 +1,11 @@
 //! OrganDonor-Setup: a small window round `install`. Without one, for tests and scripts:
-//!   OrganDonor-Setup --quiet --port <the port's folder> [--game <game folder>]
+//!   OrganDonor-Setup --quiet --port <the port's folder> [--game <game folder>] [--update]
+//! After an update the new one is started with the folders and --go: it begins by itself.
 #![windows_subsystem = "windows"]
 use eframe::egui::{self, Align2, Color32, FontFamily, FontId, Pos2, Rect, Sense, Stroke, StrokeKind, Vec2};
 use odsetup::install::{self, Event, Left};
 use odsetup::port::{self, Port};
+use odsetup::update::{self, New, MINE};
 use std::path::PathBuf;
 use std::sync::{Arc, Mutex};
 
@@ -27,7 +29,11 @@ enum At { #[default] Ready, Working, Done(Vec<Left>), Failed(String) }
 #[derive(Default, Clone)]
 struct State { at: At, looking: bool, copied: Option<usize>, models: (usize, usize), badges: (usize, usize), notes: Vec<String> }
 
-struct App { port: Option<Result<Port, String>>, game: Option<PathBuf>, state: Arc<Mutex<State>>, head: egui::TextureHandle, shown: [f32; 2], said: String, shot: Option<(String, u32)> }
+/// What GitHub says about a newer version.
+#[derive(Default, Clone, PartialEq)]
+enum News { #[default] None, Out(New), Getting(New, u64), Failed(New, String), Start(PathBuf) }
+
+struct App { news: Arc<Mutex<News>>, have: (PathBuf, Option<String>), go: bool, port: Option<Result<Port, String>>, game: Option<PathBuf>, state: Arc<Mutex<State>>, head: egui::TextureHandle, shown: [f32; 2], said: String, shot: Option<(String, u32)> }
 fn font(size: f32) -> FontId { FontId::new(size, FontFamily::Proportional) }
 fn bold(size: f32) -> FontId { FontId::new(size, FontFamily::Name("bold".into())) }
 fn picture(b: &[u8]) -> egui::ColorImage {
@@ -38,7 +44,7 @@ fn picture(b: &[u8]) -> egui::ColorImage {
     if i.color_type == png::ColorType::Rgba { egui::ColorImage::from_rgba_unmultiplied(size, &o) } else { egui::ColorImage::from_rgb(size, &o) }
 }
 impl App {
-    fn new(cc: &eframe::CreationContext<'_>, at: Option<PathBuf>, game: Option<PathBuf>) -> App {
+    fn new(cc: &eframe::CreationContext<'_>, at: Option<PathBuf>, game: Option<PathBuf>, go: bool) -> App {
         // Windows' own letters, as everywhere else on the PC
         let mut f = egui::FontDefinitions::default();
         let dir = PathBuf::from(std::env::var_os("WINDIR").unwrap_or("C:\\Windows".into())).join("Fonts");
@@ -51,23 +57,37 @@ impl App {
         cc.egui_ctx.set_fonts(f);
         cc.egui_ctx.set_theme(egui::Theme::Dark);
         let head = cc.egui_ctx.load_texture("head", picture(include_bytes!("../art/head.png")), egui::TextureOptions::LINEAR);
-        let port = at.map(|p| port::find(&p)).or_else(|| install::around().map(Ok));
-        let game = game.or_else(|| port.as_ref()?.as_ref().ok().and_then(port::game));
         let shot = std::env::var("OD_SHOT").ok().map(|s| (s, 0));
-        let mut a = App { port, game, state: Default::default(), head, shown: [0.0; 2], said: String::new(), shot };
+        let last = update::last().filter(|_| shot.is_none());
+        let port = at.map(|p| port::find(&p)).or_else(|| install::around().map(Ok)).or_else(|| port::find(&last.as_ref()?.0).ok().map(Ok));
+        let game = game.or_else(|| last.map(|l| l.1).filter(|g| install::is_game(g))).or_else(|| port.as_ref()?.as_ref().ok().and_then(port::game));
+        let news = Arc::new(Mutex::new(News::None));
+        if shot.is_none() {
+            update::tidy();
+            let (news, ctx) = (news.clone(), cc.egui_ctx.clone());
+            std::thread::spawn(move || if let Ok(Some(n)) = update::look() { *news.lock().unwrap() = News::Out(n); ctx.request_repaint() });      // (no answer: as if there were none)
+        }
+        let mut a = App { news, have: Default::default(), go, port, game, state: Default::default(), head, shown: [0.0; 2], said: String::new(), shot };
         if a.shot.is_some() { a.pose() }
         a
     }
     /// For our own pictures of the window (OD_SHOT=state|file.png; three parts: with folders as anybody's).
     fn pose(&mut self) {
-        let mut s = State { models: (0, 2469), badges: (0, 71), ..Default::default() };
+        let mut s = State { models: (0, 2469), badges: (0, 93), ..Default::default() };
         match self.shot.as_ref().unwrap().0.split('|').next().unwrap() {
             "working" => { s.at = At::Working; s.models = (1532, 2469) }
-            "badges" => { s.at = At::Working; s.models = (2469, 2469); s.badges = (29, 71) }
-            "left" => { s.at = At::Done(vec![Left::ViceHook, Left::Host]); s.models = (2469, 2469); s.badges = (71, 71) }
-            "done" => { s.at = At::Done(vec![]); s.models = (2469, 2469); s.badges = (71, 71) }
+            "badges" => { s.at = At::Working; s.models = (2469, 2469); s.badges = (29, 93) }
+            "left" => { s.at = At::Done(vec![Left::ViceHook, Left::Host]); s.models = (2469, 2469); s.badges = (93, 93) }
+            "done" => { s.at = At::Done(vec![]); s.models = (2469, 2469); s.badges = (93, 93) }
             "failed" => s.at = At::Failed("this is another version of the game (its program is number 1794000000). ORGAN DONOR 1.0.0 is made for 1.0.2.1 only".into()),
             "empty" => { self.port = None; self.game = None }
+            x @ ("out" | "getting" | "nonet") => {
+                let n = New { version: "1.1.0".into(), url: String::new(), size: 247 << 20, sha: String::new(), page: String::new() };
+                *self.news.lock().unwrap() = match x { "out" => News::Out(n), "getting" => News::Getting(n, 96 << 20), _ => News::Failed(n, "no connection to GitHub (12007)".into()) };
+                self.have.1 = Some(MINE.into())
+            }
+            "older" => self.have.1 = Some("1.0.0".into()),
+            "same" => self.have.1 = Some(MINE.into()),
             "wrong" => self.port = Some(Err("That's the game itself. Choose the port you play it with".into())),
             _ => {}
         }
@@ -80,6 +100,17 @@ impl App {
         *self.state.lock().unwrap() = s;
     }
     fn anybody(&self) -> bool { self.shot.as_ref().is_some_and(|s| s.0.split('|').count() > 2) }
+    /// The newer version, in place of this one; then it's started, and this window goes.
+    fn update(&mut self, new: New, ctx: &egui::Context) {
+        let (news, ctx, port) = (self.news.clone(), ctx.clone(), self.port.clone().and_then(|p| p.ok()));
+        *news.lock().unwrap() = News::Getting(new.clone(), 0);
+        std::thread::spawn(move || {
+            let tell = |n: u64, _| { *news.lock().unwrap() = News::Getting(new.clone(), n); ctx.request_repaint() };
+            let r = update::fetch(&new, port.as_ref(), &tell);
+            *news.lock().unwrap() = match r { Ok(p) => News::Start(p), Err(e) => News::Failed(new.clone(), format!("{e:#}")) };
+            ctx.request_repaint();
+        });
+    }
     fn start(&mut self, ctx: &egui::Context) {
         let (Some(Ok(port)), Some(game)) = (self.port.clone(), self.game.clone()) else { return };
         let (state, ctx) = (self.state.clone(), ctx.clone());
@@ -99,6 +130,7 @@ impl App {
                 ctx.request_repaint();
             };
             let r = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| install::run(&port, &game, &tell)));
+            if matches!(r, Ok(Ok(_))) { update::keep(&port.root, &game) }
             state.lock().unwrap().at = match r { Ok(Ok(l)) => At::Done(l), Ok(Err(e)) => At::Failed(format!("{e:#}")), Err(_) => At::Failed("something unexpected happened. Try again, and if it happens again, open an issue on GitHub".into()) };
             ctx.request_repaint();
         });
@@ -188,7 +220,7 @@ impl eframe::App for App {
         y += 6.0;
         // ---- what it makes
         let dt = ctx.input(|i| i.stable_dt).min(0.1);
-        for (k, (name, what, (n, of), whole)) in [("Engines and turbos", "3D models, 1.6 GB, from the cars in your game", s.models, 2469), ("Car makers' badges", "The badge you see as you enter the garage", s.badges, 71)].into_iter().enumerate() {
+        for (k, (name, what, (n, of), whole)) in [("Engines and turbos", "3D models, 1.6 GB, from the cars in your game", s.models, 2469), ("Car makers' badges", "The badge you see as you enter the garage", s.badges, 93)].into_iter().enumerate() {
             let of = if of == 0 { whole } else { of };
             let full = n as f32 / of as f32;
             self.shown[k] = if self.shot.is_some() || full < self.shown[k] { full } else { self.shown[k] + (full - self.shown[k]) * (1.0 - (-dt * 9.0).exp()) };
@@ -210,10 +242,52 @@ impl eframe::App for App {
         let ready = known.is_some() && ok_game;
         let new = known.as_ref().filter(|p| !p.tested).map(|p| p.name.clone());
         let big = |y: f32| Rect::from_min_max(Pos2::new(l, y), Pos2::new(r, y + 46.0));
+        // (which version is there: read once, when the folder changes)
+        if let Some(p) = known.as_ref().filter(|p| self.shot.is_none() && p.mods != self.have.0) { self.have = (p.mods.clone(), update::installed(&p.mods)) }
+        let have = self.have.1.clone().filter(|_| known.is_some());
+        let news = self.news.lock().unwrap().clone();
+        if let News::Start(p) = &news {
+            let mut c = std::process::Command::new(p);
+            if let Some(k) = &known { c.arg("--port").arg(&k.root); }
+            if let Some(g) = self.game.as_ref().filter(|_| ok_game) { c.arg("--game").arg(g); }
+            if ready { c.arg("--go"); }
+            match c.spawn() {
+                Ok(_) => { *self.news.lock().unwrap() = News::None; ctx.send_viewport_cmd(egui::ViewportCommand::Close) }
+                Err(_) => { open(&install::here().display().to_string()); *self.news.lock().unwrap() = News::None; self.state.lock().unwrap().at = At::Failed("The new version is there, but Windows didn't start it. Start OrganDonor-Setup.exe in the folder that just opened".into()) }
+            }
+        } else if std::mem::take(&mut self.go) && ready && s.at == At::Ready { self.start(&ctx) }
         match &s.at {
+            At::Ready | At::Failed(_) if matches!(news, News::Getting(..)) => {
+                let News::Getting(n, got) = &news else { unreachable!() };
+                let b = big(y);
+                button(ui, "go", b, &format!("Getting version {}\u{2026}  {} of {} MB", n.version, got >> 20, n.size >> 20), false, true);
+                let w = (b.width() - 2.0) * (*got as f32 / n.size.max(1) as f32).min(1.0);
+                ui.painter().rect_filled(Rect::from_min_size(Pos2::new(b.min.x + 1.0, b.max.y - 4.0), Vec2::new(w, 3.0)), 1.5, HOT);
+                wrapped(ui, Pos2::new(l, y + 56.0), r - l, "Then this window closes, and the new one goes on by itself.", font(13.0), DIM);
+            }
+            At::Ready | At::Failed(_) if matches!(news, News::Out(..) | News::Failed(..)) => {
+                let (n, why) = match &news { News::Out(n) => (n, None), News::Failed(n, w) => (n, Some(w)), _ => unreachable!() };
+                if button(ui, "go", big(y), &format!("Update to {}", n.version), true, true) { self.update(n.clone(), &ctx) }
+                let t = match (why, &have) {
+                    (Some(w), _) => format!("The update didn't work: {w}. You can also get it from the mod's page."),
+                    (_, Some(h)) => format!("Version {} is out, you have {h}. Close the game first. It downloads {} MB and installs itself. Your parts, cars and settings stay.", n.version, n.size >> 20),
+                    _ => format!("Version {} is out, this setup is for {MINE}. It downloads {} MB and goes on with the new one.", n.version, n.size >> 20),
+                };
+                let h = wrapped(ui, Pos2::new(l, y + 56.0), r - l, &t, font(13.0), if why.is_some() { BAD } else { DIM });
+                let small = |x: f32, w: f32| Rect::from_min_size(Pos2::new(x, y + 66.0 + h), Vec2::new(w, 30.0));
+                if button(ui, "page", small(l, 120.0), "What's new", true, false) { open(&n.page) }
+                if button(ui, "this", small(l + 130.0, 150.0), &format!("Install {MINE} instead"), ready, false) { *self.news.lock().unwrap() = News::None; self.start(&ctx) }
+            }
             At::Ready => {
-                if button(ui, "go", big(y), "Install", ready, true) { self.start(&ctx) }
-                let h = wrapped(ui, Pos2::new(l, y + 56.0), r - l, if ready { "Close the game first. It takes a minute or two and needs 1.6 GB of free space." } else { "Choose both folders first." }, font(13.0), DIM);
+                let (go, t) = match &have {
+                    _ if !ready => ("Install".to_string(), "Choose both folders first.".to_string()),
+                    Some(h) if update::newer(MINE, h) => (format!("Update to {MINE}"), format!("You have version {h}. Close the game first. Your parts, cars and settings stay.")),
+                    Some(h) if update::newer(h, MINE) => (format!("Go back to {MINE}"), format!("You have version {h}, and this setup is older.")),
+                    Some(h) => ("Install again".into(), format!("You have version {h}, the one in this setup. Installing it again repairs what is missing or damaged. Close the game first.")),
+                    None => ("Install".into(), "Close the game first. It takes a minute or two and needs 1.6 GB of free space.".into()),
+                };
+                if button(ui, "go", big(y), &go, ready, true) { self.start(&ctx) }
+                let h = wrapped(ui, Pos2::new(l, y + 56.0), r - l, &t, font(13.0), DIM);
                 if ready { if let Some(n) = &new { wrapped(ui, Pos2::new(l, y + 60.0 + h), r - l, &format!("ORGAN DONOR isn't tested with {n} yet. You can try it: back up your saves first."), font(13.0), WARN); } }
             }
             At::Working => {
@@ -270,11 +344,23 @@ impl eframe::App for App {
         }
     }
 }
-fn quiet(at: Option<PathBuf>, game: Option<PathBuf>) -> anyhow::Result<()> {
+fn quiet(at: Option<PathBuf>, game: Option<PathBuf>, new: bool) -> anyhow::Result<()> {
     use anyhow::Context;
     let port = match at { Some(p) => port::find(&p).map_err(|e| anyhow::anyhow!(e))?, None => install::around().context("no port: --port <its folder>")? };
     println!("{} ({}), mods in {}", port.name, if port.tested { "tested" } else { "not tested yet" }, port.mods.display());
     let game = game.or_else(|| port::game(&port)).context("no game folder")?;
+    println!("installed: {}, this setup: {MINE}", update::installed(&port.mods).unwrap_or("nothing".into()));
+    update::tidy();
+    if new {
+        if let Some(n) = update::look()? {
+            println!("version {} is out: getting it", n.version);
+            let p = update::fetch(&n, Some(&port), &|_, _| {})?;
+            let s = std::process::Command::new(p).arg("--quiet").arg("--port").arg(&port.root).arg("--game").arg(&game).status()?;
+            anyhow::ensure!(s.success(), "the new version's setup didn't finish");
+            return Ok(())
+        }
+        println!("nothing newer on GitHub");
+    }
     let last = Mutex::new((0, 0));
     let left = install::run(&port, &game, &|e| match e {
         Event::Copied(n) => println!("the mod: {n} files copied"),
@@ -287,20 +373,20 @@ fn quiet(at: Option<PathBuf>, game: Option<PathBuf>) -> anyhow::Result<()> {
     Ok(())
 }
 fn main() {
-    let (mut at, mut game, mut silent) = (None, None, false);
+    let (mut at, mut game, mut silent, mut new, mut go) = (None, None, false, false, false);
     let mut a = std::env::args_os().skip(1);
     while let Some(x) = a.next() {
-        match x.to_str() { Some("--port" | "--lmb") => at = a.next().map(PathBuf::from), Some("--game") => game = a.next().map(PathBuf::from), Some("--quiet") => silent = true, _ => {} }
+        match x.to_str() { Some("--port" | "--lmb") => at = a.next().map(PathBuf::from), Some("--game") => game = a.next().map(PathBuf::from), Some("--quiet") => silent = true, Some("--update") => new = true, Some("--go") => go = true, _ => {} }
     }
     if silent {
-        let r = quiet(at, game);
+        let r = quiet(at, game, new);
         if let Err(e) = &r { println!("It didn't work: {e:#}.") }
         std::process::exit(r.is_err() as i32);
     }
     let i = picture(include_bytes!("../art/icon.png"));
     let icon = egui::IconData { width: i.resolution()[0] as u32, height: i.resolution()[1] as u32, rgba: i.pixels().iter().flat_map(|c| c.to_srgba_unmultiplied()).collect() };
     let o = eframe::NativeOptions { viewport: egui::ViewportBuilder::default().with_inner_size([W, H]).with_resizable(false).with_maximize_button(false).with_icon(icon), centered: true, ..Default::default() };
-    if let Err(e) = eframe::run_native("ORGAN DONOR Setup", o, Box::new(|cc| Ok(Box::new(App::new(cc, at, game))))) {
+    if let Err(e) = eframe::run_native("ORGAN DONOR Setup", o, Box::new(|cc| Ok(Box::new(App::new(cc, at, game, go))))) {
         rfd::MessageDialog::new().set_title("ORGAN DONOR Setup").set_description(format!("The window couldn't be opened: {e}\n\nUpdate your graphics driver, or start it with --quiet --port <the port's folder>.")).show();
     }
 }

@@ -1,4 +1,4 @@
-ORGAN DONOR 1.0.0
+ORGAN DONOR 1.0.1
 An engine swap mod for story mode, by sKarreku
 https://github.com/sKarreku/organ-donor
 https://www.youtube.com/@sKarreku
@@ -61,11 +61,10 @@ UNINSTALL
 
 
 PROBLEMS
-  Start the setup again: it repairs what is missing or damaged.
+  Start the setup again: it repairs what is missing or damaged, and
+  offers a newer version when there is one.
   Look for "ORGAN DONOR" in mods\ViceHook.log, and open an issue on
   GitHub with those lines and the port you play with.
-  If the game freezes in the garage, wait ten seconds before you
-  close it, and attach mods\organdonor\stall.txt to the issue.
 
 
 Unofficial fan project, not affiliated with or endorsed by the makers

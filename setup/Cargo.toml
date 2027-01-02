@@ -1,6 +1,6 @@
 [package]
 name = "organdonor-setup"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "Builds ORGAN DONOR's engine models out of the player's own copy of the game"
 publish = false
@@ -33,6 +33,7 @@ rayon = "1.12.0"
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["float_roundtrip"] }
 sha2 = "0.10.9"
+miniz_oxide = "0.9"
 zstd = { version = "0.13", features = ["experimental"] }
 eframe = { version = "0.38.1", default-features = false, features = ["glow", "default_fonts"] }
 rfd = "0.18.0"
